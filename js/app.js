@@ -6,7 +6,7 @@ import * as X from './export.js';
 import * as A from './extras.js';
 import * as C from './clinics.js';
 
-export const VERSION = '1.1.0';
+export const VERSION = '1.1.1';
 const { money, viDate, TYPES, CONDITIONS, CATS } = E;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -309,7 +309,9 @@ const acts = {
   async 'clinic-update'() { toast('Đang tải…', 0); const changed = await C.update(); await render(); toast(changed ? 'Đã nạp danh sách mới' : 'Đang là bản mới nhất'); },
   'clinic-pdf': () => C.showPdf(),
   async 'clinic-save'() { await X.save(await db.getKV('clinicPdf'), `Phong kham Bao Viet ${C.data.updated}.pdf`); },
-  new: (el) => { if (!S.pack || !S.members.length) return go('#/'); S.draft = newDraft(el.dataset.id); go('#/chung-tu'); },
+  new: (el) => {
+    if (!S.pack || !S.members.length) { go('#/'); return toast(!S.pack ? 'Chưa chụp được: hãy nạp file gói quyền lợi ở Bước 1 trước' : 'Chưa chụp được: hãy bấm "Thêm người" ở Bước 2 trước', 7000); }
+    S.draft = newDraft(el.dataset.id); go('#/chung-tu'); },
   'new-history': () => { if (!S.members.length) return go('#/nguoi/moi'); S.draft = newDraft(S.filter?.who, { history: true }); go('#/chung-tu'); },
   edit: (el) => { S.draft = structuredClone(S.claims.find((c) => c.id === el.dataset.id)); S.draft.files ||= []; go('#/chung-tu'); },
   'add-item': () => { syncDraft(); S.draft.items.push({ name: '', amount: 0, cat: 'other' }); render(); },
