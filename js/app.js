@@ -4,8 +4,9 @@ import * as E from './engine.js';
 import * as ocr from './ocr.js';
 import * as X from './export.js';
 import * as A from './extras.js';
+import * as C from './clinics.js';
 
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 const { money, viDate, TYPES, CONDITIONS, CATS } = E;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -54,7 +55,8 @@ function home() {
       return `<a class="card" style="text-decoration:none" href="#/nguoi/${m.id}"><div class="row"><strong>${esc(m.name)}</strong><strong class="${L - used < L * 0.35 ? 'orange' : ''}">còn ${money(L - used)}</strong></div>${bar(L - used, L)}<p class="small">${warn ? `<span class="red">${esc(warn)}</span>` : today() < el.from ? `Khám bệnh thường được trả từ ${viDate(el.from)}` : used ? 'Đã dùng ' + money(used) : 'Chưa sử dụng'}</p></a>`;
     }).join('')}
     ${dl ? `<a class="card" style="text-decoration:none" href="#/hoso/${dl.c.id}"><div class="row"><span>Hạn nộp hồ sơ gần nhất</span><strong class="orange">${viDate(dl.due)}</strong></div><p class="small">${deadlines().length} hồ sơ chưa nộp</p></a>` : ''}
-    <a class="btn" href="#/hoi">Hỏi trước khi đi khám</a>`;
+    <a class="btn" href="#/hoi">Hỏi trước khi đi khám</a>
+    <a class="btn" href="#/pk">Phòng khám bảo lãnh</a>`;
 }
 
 /* ---------- Người ---------- */
@@ -171,7 +173,8 @@ function search() {
   const hit = (s) => { const t = ' ' + E.norm(s).replace(/[^a-z0-9]+/g, ' ') + ' '; return words.every((w) => t.includes(' ' + w)); };
   const topics = q ? S.pack.topics.filter((t) => hit(t.t + ' ' + t.a + ' ' + t.k)) : S.pack.topics;
   const excl = q ? S.pack.exclusions.filter((e) => hit(e.text)) : [];
-  const clinics = q && S.clinics ? S.clinics.filter((c) => hit(c)).slice(0, 15) : [];
+  const found = q ? C.find(q).slice(0, 15) : [];
+  const clinics = q && !C.data && S.clinics ? S.clinics.filter((c) => hit(c)).slice(0, 15) : [];
   const V = { yes: ['Được trả', 'green'], no: ['Không trả', 'red'], cond: ['Có điều kiện', 'orange'], info: ['Thông tin', ''] };
   return `<h1>Tra cứu</h1>
     <form data-submit="search"><label>Từ khóa<input name="q" value="${esc(q)}" enterkeyhint="search"></label></form>
@@ -179,10 +182,11 @@ function search() {
     ${topics.map((t) => `<div class="card"><strong>${esc(t.t)}</strong><span class="small ${V[t.v][1]}">${V[t.v][0]}</span><span>${esc(t.a)}</span><p class="small">${esc(t.s)}</p></div>`).join('')}
     ${excl.length ? '<h2>Điểm loại trừ liên quan</h2>' + excl.map((e) => `<div class="card"><strong class="red">Loại trừ ${e.n}</strong><span>${esc(e.text)}</span></div>`).join('') : ''}
     ${clinics.length ? `<h2>Trong danh sách phòng khám đã nạp</h2><div class="card">${clinics.map((c) => `<span>${esc(c)}</span>`).join('')}</div>` : ''}
-    ${q && !topics.length && !excl.length ? '<div class="card">Không thấy trong bộ quy định. Hãy hỏi thêm bên dưới hoặc hỏi Bảo Việt.</div>' : ''}
+    ${found.length ? '<h2>Phòng khám bảo lãnh</h2>' + found.map(C.card).join('') : ''}
+    ${q && !topics.length && !excl.length && !found.length ? '<div class="card">Không thấy trong bộ quy định. Hãy hỏi thêm bên dưới hoặc hỏi Bảo Việt.</div>' : ''}
     <details><summary>Cả 38 điểm loại trừ</summary><div class="card">${S.pack.exclusions.map((e) => `<p class="small"><b>${e.n}.</b> ${esc(e.text)}</p>`).join('')}</div></details>
     <form class="card" data-submit="ai"><strong>Hỏi AI</strong><label>Câu hỏi (không ghi tên, bệnh án)<textarea name="q">${esc(q)}</textarea></label><button name="go" value="claude">Hỏi Claude (chép câu hỏi)</button><button name="go" value="free">Hỏi AI miễn phí trong app</button><pre id="answer"></pre></form>
-    <a class="btn" href="https://baoviet.com.vn/insurance/Dich-vu-khach-hang/Dich-vu-bao-lanh-vien-phi--chi-tra-boi-thuong/CustomerServices/159/" target="_blank" rel="noopener">Danh sách phòng khám trên web Bảo Việt</a>`;
+    <a class="btn" href="#/pk">Danh sách phòng khám bảo lãnh</a>`;
 }
 function ask() {
   if (!S.pack || !S.members.length) return home();
@@ -221,7 +225,7 @@ async function settings() {
     <form class="card" data-submit="sync"><strong>Đồng bộ Google Drive</strong><p class="small">Hai máy đăng nhập cùng một tài khoản Google của gia đình. ${last ? 'Lần đồng bộ: ' + new Date(last).toLocaleString('vi-VN') : ''}</p>${field('Mã ứng dụng Google (Client ID)', 'clientId', await db.getKV('clientId', ''))}<button class="primary">Đồng bộ ngay</button></form>
     <form class="card" data-submit="lock"><strong>Khóa app</strong><p class="small">${lock.hash ? 'Đang bật khóa PIN' : 'Chưa bật'}${lock.cred ? ' và vân tay/khuôn mặt' : ''}</p>${field('Đặt PIN mới (ít nhất 4 số)', 'pin', '', 'password', 'inputmode="numeric" autocomplete="new-password"')}<button>Lưu PIN</button>${lock.hash ? '<button type="button" data-act="bio">Bật vân tay / khuôn mặt</button><button type="button" class="danger" data-act="unlock-off">Tắt khóa</button>' : ''}</form>
     <form class="card" data-submit="key"><strong>AI miễn phí trong app (tùy chọn)</strong><p class="small">Nội dung gửi lên gói miễn phí của Google có thể được người thật đọc. Chỉ hỏi quy định, không ghi tên hay bệnh án. Để trống là tắt.</p>${field('Khóa Gemini API', 'key', await db.getKV('aiKey', ''), 'password', 'autocomplete="off"')}<button>Lưu khóa</button></form>
-    <div class="card"><strong>Phòng khám bảo lãnh</strong><p class="small">${S.clinics?.length ? S.clinics.length + ' dòng đã nạp' : 'Chưa nạp. Xin file danh sách từ HR/Bảo Việt.'}</p><label>Nạp file Excel hoặc CSV<input type="file" data-change="clinics" accept=".xlsx,.csv"></label></div>
+    <div class="card"><strong>Phòng khám bảo lãnh</strong><a class="btn" href="#/pk">Mở danh sách của Bảo Việt</a><p class="small">${S.clinics?.length ? S.clinics.length + ' dòng đã nạp' : 'Ngoài ra có thể nạp file riêng (ví dụ danh sách HR gửi).'}</p><label>Nạp file Excel hoặc CSV<input type="file" data-change="clinics" accept=".xlsx,.csv"></label></div>
     <button data-act="remind-all">Đưa tất cả hạn nộp vào Lịch</button>
     <p class="small">Phiên bản ${VERSION}</p>`;
 }
@@ -244,13 +248,27 @@ async function render() {
   else if (page === 'tracuu') html = search();
   else if (page === 'hoi') html = ask();
   else if (page === 'bhyt') html = bhytPage();
+  else if (page === 'pk') html = C.page();
   else if (page === 'caidat') html = await settings();
   else html = home();
   view.innerHTML = html;
   const nav = [['', 'Trang chủ'], ['tracuu', 'Tra cứu'], ['chup', 'Chụp'], ['hoso', 'Hồ sơ'], ['bhyt', 'BHYT']];
   $('#nav').innerHTML = S.locked ? '' : nav.map(([p, t]) => (p === 'chup' ? `<a href="#/chung-tu" data-act="new">${t}</a>` : `<a href="#/${p}" class="${page === p ? 'on' : ''}">${t}</a>`)).join('');
 }
-window.addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { render(); scrollTo(0, 0); autoClinics(); });
+// Mở màn hình Phòng khám thì tự kiểm tra bản mới (mỗi lần mở app một lần).
+let checked = false;
+async function autoClinics() {
+  if (checked || S.locked || location.hash !== '#/pk' || !navigator.onLine) return;
+  checked = true;
+  try { if (await C.update()) { if (location.hash === '#/pk') await render(); toast('Đã cập nhật danh sách phòng khám'); } } catch (e) { checked = false; toast(e.message); }
+}
+document.addEventListener('input', (e) => {
+  const k = e.target.dataset.clinic;
+  if (!k) return;
+  C.filter[k] = e.target.value;
+  $('#clinic-list').innerHTML = C.results();
+});
 
 /* ---------- Đọc lại biểu mẫu đang sửa ---------- */
 function syncDraft() {
@@ -288,6 +306,9 @@ function applyRead(r) {
 
 /* ---------- Hành động ---------- */
 const acts = {
+  async 'clinic-update'() { toast('Đang tải…', 0); const changed = await C.update(); await render(); toast(changed ? 'Đã nạp danh sách mới' : 'Đang là bản mới nhất'); },
+  'clinic-pdf': () => C.showPdf(),
+  async 'clinic-save'() { await X.save(await db.getKV('clinicPdf'), `Phong kham Bao Viet ${C.data.updated}.pdf`); },
   new: (el) => { if (!S.pack || !S.members.length) return go('#/'); S.draft = newDraft(el.dataset.id); go('#/chung-tu'); },
   'new-history': () => { if (!S.members.length) return go('#/nguoi/moi'); S.draft = newDraft(S.filter?.who, { history: true }); go('#/chung-tu'); },
   edit: (el) => { S.draft = structuredClone(S.claims.find((c) => c.id === el.dataset.id)); S.draft.files ||= []; go('#/chung-tu'); },
@@ -462,8 +483,10 @@ async function warmCache() {
   await db.upgradeIfNeeded();
   await reload();
   S.clinics = await db.getKV('clinics', []);
+  await C.load();
   S.locked = !!(await db.getKV('lock'))?.hash;
   await render();
+  autoClinics();
   navigator.storage?.persist?.();
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').then(warmCache).catch(() => {});
 })().catch(fail);
