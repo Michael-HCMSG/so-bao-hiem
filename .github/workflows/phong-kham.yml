@@ -5,7 +5,7 @@ on:
     - cron: '17 23 * * *'   # 06:17 sang gio Viet Nam
   workflow_dispatch: {}
   push:
-    paths: ['.github/workflows/phong-kham.yml']
+    paths: ['.github/workflows/phong-kham.yml', 'tools/phong_kham.py']
 
 permissions:
   contents: write
@@ -19,14 +19,15 @@ jobs:
         run: |
           curl -fsSL --retry 3 --max-time 180 -o moi.pdf https://baovietonline.com.vn/uploads/docs/He-thong-bao-lanh-BHBV.pdf
           head -c 4 moi.pdf | grep -q '%PDF'
-      - name: Luu neu co thay doi
+      - name: Tach bang va luu neu co thay doi
         run: |
+          pip install --quiet pdfplumber==0.11.10
           mkdir -p data
-          if cmp -s moi.pdf data/phong-kham.pdf; then echo "Khong co ban moi"; rm moi.pdf; exit 0; fi
+          python tools/phong_kham.py moi.pdf data/phong-kham.json
           mv moi.pdf data/phong-kham.pdf
-          printf '{"updated":"%s","size":%s,"source":"https://baovietonline.com.vn/uploads/docs/He-thong-bao-lanh-BHBV.pdf"}\n' "$(TZ=Asia/Ho_Chi_Minh date +%F)" "$(stat -c %s data/phong-kham.pdf)" > data/phong-kham.json
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
+          git diff --cached --quiet && { echo "Khong co ban moi"; exit 0; }
           git commit -m "Cap nhat danh sach phong kham"
           git push
