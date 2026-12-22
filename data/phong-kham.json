@@ -1,1 +1,4865 @@
-{"updated":"2026-12-22","size":855691,"source":"https://baovietonline.com.vn/uploads/docs/He-thong-bao-lanh-BHBV.pdf"}
+{
+ "updated": "2026-12-08",
+ "source": "https://baovietonline.com.vn/uploads/docs/He-thong-bao-lanh-BHBV.pdf",
+ "items": [
+  {
+   "no": 1,
+   "area": "Hà Nội",
+   "name": "Bệnh viện An Việt",
+   "public": false,
+   "address": "1E Trường Chinh, Phường Tương Mai",
+   "phone": [
+    "(024) 6262 8628"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7 : 8h - 17h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 2,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Bạch Mai Ngoại trú: Khoa khám chữa bệnh theo yêu cầu (Nhà K1) Nội trú: Toàn viện",
+   "public": true,
+   "address": "78 đường Giải Phóng, Phường Kim Liên",
+   "phone": [
+    "(024) 3869 3731"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 -12h, 13h - 16h30",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc điều trị ngoại trú và chi phí thuốc sau ra viện"
+  },
+  {
+   "no": 3,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Bệnh Nhiệt đới TW Ngoại trú: Trung tâm khám chữa bệnh theo yêu cầu và quốc tế Nội trú: Toàn viện",
+   "public": true,
+   "address": "Thôn Bầu, Xã Thiên Lộc",
+   "phone": [
+    "(024) 3576 3023"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 14h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 4,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Bưu Điện",
+   "public": true,
+   "address": "49 Trần Điền, Phường Phương Liệt",
+   "phone": [
+    "(024) 3640 2293"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 5,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Chỉnh hình và Phục hồi chức năng Hà Nội Cơ sở 1",
+   "public": true,
+   "address": "5 Hữu Nghị, Phường Tùng Thiện",
+   "phone": [
+    "(024) 3383 8346"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 6,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Chỉnh hình và Phục hồi chức năng Hà Nội Cơ sở 2",
+   "public": true,
+   "address": "Ngõ Hòa Bình 4, Phường Bạch Mai",
+   "phone": [
+    "(024) 3624 2049"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 7,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Bảo Sơn 2",
+   "public": false,
+   "address": "52 Nguyễn Chí Thanh, Phường Láng",
+   "phone": [
+    "(024) 3775 7099"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 -12h, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 8,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Đức Giang",
+   "public": true,
+   "address": "54 Trường Lâm, Phường Việt Hưng",
+   "phone": [
+    "(024) 3827 2075"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 -17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 9,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Hà Thành",
+   "public": false,
+   "address": "57-59-61 Vũ Thạnh, Phường Ô Chợ Dừa",
+   "phone": [
+    "(024) 3765 5599"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h30 - 17h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 10,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Hòe Nhai Cơ sở 1",
+   "public": true,
+   "address": "17 và 34 Phố Hòe Nhai, Phường Ba Đình",
+   "phone": [
+    "(024) 3927 3036"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6 : 7h30 - 12h, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 11,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Hòe Nhai Cơ sở 2",
+   "public": true,
+   "address": "34 Ngõ 53, Tân Ấp, Phường Hồng Hà",
+   "phone": [
+    "(024) 3927 2980"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6 : 7h30 - 12h, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 12,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Hồng Ngọc",
+   "public": false,
+   "address": "55 Yên Ninh, Phường Ba Đình",
+   "phone": [
+    "(024) 3716 1239",
+    "0918 221 835"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 18h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 13,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Hồng Ngọc - Phúc Trường Minh",
+   "public": false,
+   "address": "8 Châu Văn Liêm, Phường Từ Liêm",
+   "phone": [
+    "(024) 7300 8866"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h30 - 19h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 14,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Hồng Phát",
+   "public": false,
+   "address": "219 Lê Duẩn, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3942 9999"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 15,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Medlatec",
+   "public": false,
+   "address": "42-44 Nghĩa Dũng, Phường Hồng Hà",
+   "phone": [
+    "(024) 3716 2066"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: 24/7 Ngoại trú: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 16,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Phương Đông",
+   "public": false,
+   "address": "9 Phố Viên, Phường Đông Ngạc",
+   "phone": [
+    "1900 1806",
+    "0862 248 699"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 17,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Quốc tế Bắc Hà",
+   "public": false,
+   "address": "137 đường Nguyễn Văn Cừ, Phường Bồ Đề",
+   "phone": [
+    "(024) 2220 7742"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 18,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Quốc tế Thiên Đức",
+   "public": false,
+   "address": "207 đường Phùng Hưng, Phường Hà Đông",
+   "phone": [
+    "1900 969 638",
+    "(024) 2324 0517"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h - 12h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 19,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Quốc tế Thu Cúc",
+   "public": false,
+   "address": "286 Thụy Khuê, Phường Tây Hồ",
+   "phone": [
+    "1900 558 896"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 20,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Smart City",
+   "public": false,
+   "address": "Số 2A, Đường Tây Mỗ, Phường Tây Mỗ",
+   "phone": [
+    "0919 981 658"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 12h, 13h - 17h Thứ 7: 7h30 - 12h (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h30, 17h - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 21,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Times City",
+   "public": false,
+   "address": "458 Minh Khai, Phường Vĩnh Tuy",
+   "phone": [
+    "(024) 3974 3556"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 17h Thứ 7: 8h - 12h (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 8h, 17h - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 22,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Sóc Sơn",
+   "public": true,
+   "address": "Thôn Miếu Thờ, Xã Sóc Sơn",
+   "phone": [
+    "(024) 3595 3784"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 23,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đa khoa Xanh Pôn Trung tâm kỹ thuật cao và tiêu hóa Hà Nội",
+   "public": true,
+   "address": "12 Chu Văn An, Phường Ba Đình",
+   "phone": [
+    "0989 809 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h15 - 12h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú. 3. Không bảo lãnh trường hợp: Có chi phí không thuộc phạm vi bảo hiểm"
+  },
+  {
+   "no": 24,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đại học Y Hà Nội Cơ sở Hoàng Mai",
+   "public": true,
+   "address": "Ngõ 587 đường Tam Trinh, Phường Hoàng Mai",
+   "phone": [
+    "(024) 6687 0953"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 16h Thứ 7: 8h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 25,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đại học Y Hà Nội Cơ sở Tôn Thất Tùng",
+   "public": true,
+   "address": "1 Tôn Thất Tùng, Phường Kim Liên",
+   "phone": [
+    "(024) 3852 3798"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 16h Thứ 7: 8h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 26,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Đông Đô",
+   "public": false,
+   "address": "5 Đào Duy Anh, Phường Kim Liên",
+   "phone": [
+    "(024) 6278 4449"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 27,
+   "area": "Hà Nội",
+   "name": "Bệnh viện E (Không bao gồm Trung tâm Tim mạch)",
+   "public": true,
+   "address": "89 Trần Cung, Phường Nghĩa Đô",
+   "phone": [
+    "(024) 3754 3650"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h30 - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh trường hợp: Tai nạn"
+  },
+  {
+   "no": 28,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Hữu Nghị",
+   "public": true,
+   "address": "1 Trần Khánh Dư, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3972 2231",
+    "Khoa KCB TYC: (024)",
+    "3972 4158"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 11h, 13h -17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 29,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Hữu nghị Việt Đức Khoa khám bệnh theo yêu cầu",
+   "public": true,
+   "address": "Tầng 1 Nhà H, 16 Phủ Doãn, Phường Hoàn Kiếm",
+   "phone": [
+    "(024) 37 17 0665",
+    "1900 1902"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6 : 7h - 12h, 13h - 15h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú 3. Không bảo lãnh trong trường hợp sử dụng gói dịch vụ"
+  },
+  {
+   "no": 30,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Hữu nghị Việt Đức Cơ sở Khoa 1C",
+   "public": true,
+   "address": "8 Phủ Doãn, Phường Hoàn Kiếm",
+   "phone": [
+    "(024) 3828 9402"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 16h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú 3. Không bảo lãnh trong trường hợp sử dụng gói dịch vụ"
+  },
+  {
+   "no": 31,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Lão khoa TW",
+   "public": true,
+   "address": "1A Phương Mai, Phường Kim Liên",
+   "phone": [
+    "(024) 3576 4558"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 11h30, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 32,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Mắt Quốc tế DND",
+   "public": false,
+   "address": "126-128 Bùi Thị Xuân, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3974 9180"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 17h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 33,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Mặt Trời",
+   "public": false,
+   "address": "1 Nguyễn Hữu Liêu, Khu Ngoại giao đoàn, Phường Xuân Đỉnh",
+   "phone": [
+    "(024) 3333 8888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - T7: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 34,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Mắt Việt Nhật",
+   "public": false,
+   "address": "122 Triệu Việt Vương, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3974 8307"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h30 - 16h30 Thứ 7: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 35,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Nhi Hà Nội",
+   "public": true,
+   "address": "Đường Nguyễn Trác, Phường Dương Nội",
+   "phone": [
+    "0332 454 387"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 -12h, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 36,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Nhi TW Trung tâm Quốc tế",
+   "public": true,
+   "address": "18/879 đường La Thành, Phường Láng",
+   "phone": [
+    "(024) 6273 8906"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 13h30, 13h30 - 16h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 37,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Nội tiết TW Cơ sở 1",
+   "public": true,
+   "address": "Ngõ 215 đường Ngọc Hồi, đường Ngọc Hồi, Phường Yên Sở",
+   "phone": [
+    "(024) 6288 5158"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 13h30, 14h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 38,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Nội tiết TW Cơ sở 2 (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": true,
+   "address": "80 ngõ 82 Yên Lãng, Phường Đống Đa",
+   "phone": [
+    "(024) 3853 3527"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 13h30, 14h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú. 3. Không bảo lãnh trường hợp: Có chi phí không thuộc phạm vi bảo hiểm"
+  },
+  {
+   "no": 39,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Phụ sản An Thịnh",
+   "public": false,
+   "address": "496 Bạch Mai, Phường Bạch Mai",
+   "phone": [
+    "(024) 6250 4455"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 12h, 13h30 - 15h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 40,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Phụ Sản Hà Nội Cơ sở 1",
+   "public": true,
+   "address": "929 đường La Thành, Phường Láng",
+   "phone": [
+    "0969 396 387"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Nội trú: Thứ 2 - 6: 7h30 - 16h30 Ngoại trú: Thứ 2 - 6: 7h -12h; 13h30 - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Không bảo lãnh phí thuốc sau ra viện 2. Bảo lãnh ngoại trú áp dụng tại Khoa khám chuyên gia B1, tầng 1 nhà B"
+  },
+  {
+   "no": 41,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Phụ Sản Hà Nội Cơ sở 2",
+   "public": true,
+   "address": "38 Cảm Hội, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 6278 5746"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 42,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Phụ Sản Hà Nội Cơ sở 3",
+   "public": true,
+   "address": "10 Quang Trung, Phường Hà Đông",
+   "phone": [
+    "(024) 3351 2424"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 43,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Quân Y 354",
+   "public": true,
+   "address": "120 Đốc Ngữ, Phường Ngọc Hà",
+   "phone": [
+    "069 574 256"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 -15h30 Thứ 7: 8h - 15h (chỉ bảo lãnh ngoại trú tại Khoa KCB theo yêu cầu)",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 44,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Răng Hàm Mặt TW Hà Nội (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": true,
+   "address": "40B Tràng Thi, Phường Hoàn Kiếm",
+   "phone": [
+    "(024) 3928 5172"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 16h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú. 3. Không bảo lãnh trường hợp: Có chi phí không thuộc phạm vi bảo hiểm"
+  },
+  {
+   "no": 45,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Tai mũi Họng TW Khu khám và điều trị theo yêu cầu",
+   "public": true,
+   "address": "78 đường Giải Phóng, Phường Kim Liên",
+   "phone": [
+    "(024) 3868 6050"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h30 - 16h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú. 3. Không bảo lãnh trường hợp: Có chi phí không thuộc phạm vi bảo hiểm"
+  },
+  {
+   "no": 46,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Thanh Nhàn",
+   "public": true,
+   "address": "42 Thanh Nhàn, Phường Bạch Mai",
+   "phone": [
+    "(024) 3971 4373"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h -12h; 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 47,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Tim Hà Nội Cơ sở 1",
+   "public": true,
+   "address": "92 Trần Hưng Đạo, Phường Cửa Nam",
+   "phone": [
+    "(024) 3942 0046",
+    "0964 792 233"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 15h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 48,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Tim Hà Nội Cơ sở 2",
+   "public": true,
+   "address": "103 Võ Chí Công, Phường Xuân Đỉnh",
+   "phone": [
+    "(024) 3942 2430"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 15h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 49,
+   "area": "Hà Nội",
+   "name": "Bệnh viện TW Quân Đội 108 Ngoại trú: TT khám sức khỏe định kỳ Nội trú: Khu điều trị & phẫu thuật theo yêu cầu, TT khám bệnh đa khoa & điều trị theo yêu cầu (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": true,
+   "address": "Nhà C1-1, 1 Trần Hưng Đạo, Phường Hai Bà Trưng",
+   "phone": [
+    "069 572 400"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 10h30, 13h30 - 15h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh trường hợp: - Khám sức khỏe định kì có phát sinh thêm chi phí ngoài gói - Điều trị ngoại trú có thực hiện cận lâm sàng hoặc thăm dò chức năng cần sử dụng các vật tư đặc biệt - Điều trị tại khu xạ trị theo yêu cầu"
+  },
+  {
+   "no": 50,
+   "area": "Hà Nội",
+   "name": "Bệnh viện Việt Pháp Hà Nội",
+   "public": false,
+   "address": "1 Phương Mai, Phường Kim Liên",
+   "phone": [
+    "(024) 3577 1100"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h30 - 12h, 14h - 17h30 Thứ 7: 8h30 - 12h Cấp cứu: 24/7",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 51,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Bệnh viện Đại học Y Hà Nội Cơ sở Cầu Giấy",
+   "public": true,
+   "address": "10 Trương Công Giai, Phường Cầu Giấy",
+   "phone": [
+    "(024) 3852 3798"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 16h Thứ 7: 8h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 52,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Công nghệ cao Nura",
+   "public": false,
+   "address": "Tầng 1, Mipec Tower, 229 Tây Sơn, Phường Kim Liên",
+   "phone": [
+    "1800 646 768"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2-6: 8h - 17h Thứ 7: 8h30 - 12h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 53,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Dr.Binh Tele_Clinic",
+   "public": false,
+   "address": "11-13-15 Trần Xuân Soạn, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3941 0788"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 54,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Đại học Y Hà Nội Cơ sở Vĩnh Hưng",
+   "public": true,
+   "address": "Ngõ 471, đường Lĩnh Nam, Phường Vĩnh Hưng",
+   "phone": [
+    "0332 962 026"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2-6: 8h - 16h Thứ 7: 8h - 12h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 55,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Hồng Ngọc Cơ sở Hà Đông",
+   "public": false,
+   "address": "Tầng 1, HPC Landmark 105, Khu đô thị mới Văn Khê, Phường Hà Đông",
+   "phone": [
+    "(024) 3927 5568",
+    "(Máy lẻ 6)"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 56,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Hồng Ngọc Cơ sở Thanh Xuân",
+   "public": false,
+   "address": "Tầng 1, N02, TTTM TNL Plaza Goldseason, 47 Nguyễn Tuân, Phường Thanh Xuân",
+   "phone": [
+    "(024) 3927 5568",
+    "(Máy lẻ 9)"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 57,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Hồng Ngọc Cơ sở Việt Hưng",
+   "public": false,
+   "address": "Tầng 3, tòa B, Savico Megamall, 07- 09 Nguyễn Văn Linh, Phường Việt Hưng",
+   "phone": [
+    "(024) 3927 5568",
+    "(Máy lẻ 5)"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 58,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Hồng Ngọc Cơ sở Xuân Đỉnh",
+   "public": false,
+   "address": "Tầng 1, tầng 2, tầng 3 - Kosmo Tây Hồ, 161 Xuân La, Phường Xuân Đỉnh",
+   "phone": [
+    "(024) 3927 5568",
+    "(Máy lẻ 3)"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 59,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Hồng Ngọc Cơ sở Yên Hòa",
+   "public": false,
+   "address": "Tầng 10, tòa nhà Keangnam Hanoi Landmark Tower, Phường Yên Hòa",
+   "phone": [
+    "(024) 3927 5568",
+    "(Máy lẻ 8)"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 60,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Medelab (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": false,
+   "address": "86-88 Nguyễn Lương Bằng, Phường Đống Đa",
+   "phone": [
+    "(024) 3845 6868"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 61,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Medlatec Cầu Giấy",
+   "public": false,
+   "address": "2 ngõ 82 phố Duy Tân, Phường Cầu Giấy",
+   "phone": [
+    "1900 565 656"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h30; 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 62,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Medlatec Tây Hồ",
+   "public": false,
+   "address": "99 Trích Sài, Phường Tây Hồ",
+   "phone": [
+    "(024) 3716 2066"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 63,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Medlatec Thanh Xuân",
+   "public": false,
+   "address": "3 Khuất Duy Tiến, Phường Thanh Xuân",
+   "phone": [
+    "1900 565 656"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 64,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Quốc tế Thu Cúc Cơ sở Đại Từ",
+   "public": false,
+   "address": "Tầng hầm và tầng 1, tòa nhà HH01, Eco lakeview, 32 Đại Từ, Phường Định Công",
+   "phone": [
+    "1900 558 896"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h -17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 65,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Quốc tế Thu Cúc Cơ sở Trần Duy Hưng",
+   "public": false,
+   "address": "216 Trần Duy Hưng, Phường Yên Hòa",
+   "phone": [
+    "1900 558 896"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h -17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 66,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Quốc tế Vinmec Ocean Park",
+   "public": false,
+   "address": "Tầng 1, tòa nhà Hải Âu, Khu đô thị Vinhomes Ocean Park 1, Phường Xuân Phương",
+   "phone": [
+    "(024) 3975 6888"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 17h Thứ 7: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 67,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Quốc tế Vinmec Times City",
+   "public": false,
+   "address": "458 Minh Khai, Phường Vĩnh Tuy",
+   "phone": [
+    "0936 005 168"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h -17h Thứ 7: 8h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 68,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa SBB",
+   "public": false,
+   "address": "199 Trường Chinh, Phường Phương Liệt",
+   "phone": [
+    "(024) 4449 9989"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 11h30, 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 69,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Tomec",
+   "public": false,
+   "address": "38 Lê Văn Hưu, Phường Cửa Nam",
+   "phone": [
+    "(024) 3845 8989"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 70,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Vietlife",
+   "public": false,
+   "address": "14 Trần Bình Trọng, Phường Cửa Nam",
+   "phone": [
+    "(024) 7307 8999",
+    "0913 095 115"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 8h - 17h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 71,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa Việt Hàn",
+   "public": false,
+   "address": "246 Phố Huế, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3945 4688"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 13h30, 13h30 - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 72,
+   "area": "Hà Nội",
+   "name": "Phòng khám Đa khoa VIP 12",
+   "public": false,
+   "address": "Tầng 3, tòa nhà Hòa Phát, 257 Giải Phóng, Phường Bạch Mai",
+   "phone": [
+    "1800 585 829",
+    "0933 898 558"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h - 11h30 Chiều thứ 2, thứ 3, thứ 6: 13h30 - 15h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 73,
+   "area": "Hà Nội",
+   "name": "Nha khoa BeDental Cơ sở Hoàng Ngân",
+   "public": false,
+   "address": "Số 129 Hoàng Ngân, Phường Yên Hòa",
+   "phone": [
+    "0766 128 080"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h30 - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 74,
+   "area": "Hà Nội",
+   "name": "Nha khoa BeDental Cơ sở Thi Sách",
+   "public": false,
+   "address": "7B Thi Sách, Phường Hai Bà Trưng",
+   "phone": [
+    "0934 619 090",
+    "0899 555 636",
+    "0766 008 080"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h30 - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 75,
+   "area": "Hà Nội",
+   "name": "Nha khoa Dr. Lê Hưng và Cộng sự",
+   "public": false,
+   "address": "3 ngõ 45 Hào Nam, ngõ 45 Hào Nam, Phường Ô Chợ Dừa",
+   "phone": [
+    "(024) 3851 7888",
+    "0941 083 888"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h30 - 19h Thứ 7, CN: 8h30 - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 76,
+   "area": "Hà Nội",
+   "name": "Nha khoa Hải Châu",
+   "public": false,
+   "address": "Kiốt số 3 Tòa C Vinaconex 2, Khu đô thị Kim Văn - Kim Lũ, Phường Định Công",
+   "phone": [
+    "(024) 3350 2686"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 9h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 77,
+   "area": "Hà Nội",
+   "name": "Nha khoa Home",
+   "public": false,
+   "address": "30 Triệu Việt Vương, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3828 9999"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 19h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 78,
+   "area": "Hà Nội",
+   "name": "Nha khoa IMED",
+   "public": false,
+   "address": "Tầng 3, Tòa nhà 125 Hoàng Ngân, Phường Yên Hòa",
+   "phone": [
+    "0972 435 008"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 15h - 19h Thứ 7: 9h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 79,
+   "area": "Hà Nội",
+   "name": "Nha khoa Meddental",
+   "public": false,
+   "address": "87 Bùi Thị Xuân, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3822 8585",
+    "0947 881 885"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h30 - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 80,
+   "area": "Hà Nội",
+   "name": "Nha khoa Navii",
+   "public": false,
+   "address": "42 Cửa Đông, Phường Hoàn Kiếm",
+   "phone": [
+    "(024) 3747 8292"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 81,
+   "area": "Hà Nội",
+   "name": "Nha khoa Nguyễn Du",
+   "public": false,
+   "address": "02-04 Nguyễn Du, Phường Cửa Nam",
+   "phone": [
+    "(024) 3943 2715"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h30 - 19h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 82,
+   "area": "Hà Nội",
+   "name": "Nha khoa Ori Smile",
+   "public": false,
+   "address": "Tầng 6, 605 Quang Trung, Phường Kiến Hưng",
+   "phone": [
+    "0918 196 991"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 19h CN : 8h - 16h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 83,
+   "area": "Hà Nội",
+   "name": "Nha khoa Quốc tế Việt Pháp",
+   "public": false,
+   "address": "6 Thái Hà, Phường Đống Đa",
+   "phone": [
+    "0967 501 199"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 19h CN : 8h - 17h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 84,
+   "area": "Hà Nội",
+   "name": "Nha khoa Quốc tế Việt Sing",
+   "public": false,
+   "address": "12 Nguyễn Du, Phường Cửa Nam",
+   "phone": [
+    "1900 0286"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 19h CN: 8h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 85,
+   "area": "Hà Nội",
+   "name": "Nha khoa thuộc Viện Đào Tạo Răng Hàm Mặt (Đại học Y Hà Nội)",
+   "public": true,
+   "address": "Nhà A7, Trường Đại học Y Hà Nội, 1 Tôn Thất Tùng, Phường Kim Liên",
+   "phone": [
+    "(024) 3811 1777"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 86,
+   "area": "Hà Nội",
+   "name": "Nha khoa Úc Châu",
+   "public": false,
+   "address": "03 Nguyễn Du, Phường Hai Bà Trưng",
+   "phone": [
+    "(024) 3944 5216"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h30 - 19h CN: 8h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 87,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện An Bình",
+   "public": true,
+   "address": "146 An Bình, Phường An Đông",
+   "phone": [
+    "(028) 3923 4359"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 88,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện An Sinh",
+   "public": false,
+   "address": "10 Trần Huy Liệu, Phường Phú Nhuận",
+   "phone": [
+    "(028) 3845 7777"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 89,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Chấn thương Chỉnh hình Sài Gòn Cơ sở Phú Nhuận",
+   "public": false,
+   "address": "140C Nguyễn Trọng Tuyển, Phường Phú Nhuận",
+   "phone": [
+    "(028) 3845 6139",
+    "(028) 3991 2030"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 90,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Chấn thương Chỉnh hình Sài Gòn Cơ sở Tân Sơn Hòa",
+   "public": false,
+   "address": "305 Lê Văn Sỹ, Phường Tân Sơn Hòa",
+   "phone": [
+    "(028) 3845 6139",
+    "(028) 3991 2030"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 11h, 13h - 16h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 91,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Chuyên khoa Ngoại thần kinh Quốc tế",
+   "public": false,
+   "address": "65A Lũy Bán Bích, Phường Phú Thạnh",
+   "phone": [
+    "(028) 3961 6974"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 92,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Gia Định",
+   "public": false,
+   "address": "425-427-429 Nơ Trang Long, Phường Bình Lợi Trung",
+   "phone": [
+    "(028) 3512 4688"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 12h, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 93,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Hồng Đức III",
+   "public": false,
+   "address": "32/2 Thống Nhất, Phường Gò Vấp",
+   "phone": [
+    "(028) 3996 9999"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 17h Thứ 7, CN: 7h30 - 11h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 94,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Quốc tế Hoàn Mỹ Thủ Đức",
+   "public": false,
+   "address": "241 Hoàng Cầm, Phường Linh Xuân",
+   "phone": [
+    "(028) 7300 5239"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 95,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Quốc tế Nam Sài Gòn",
+   "public": false,
+   "address": "88 Ðường số 8, Khu dân cư Trung Sơn, Xã Bình Hưng",
+   "phone": [
+    "(028) 5429 2826"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 96,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Quốc tế Sài Gòn",
+   "public": false,
+   "address": "9-11-13-15 Trịnh Văn Cấn, Phường Bến Thành",
+   "phone": [
+    "(028) 3821 3456"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 97,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Central Park",
+   "public": false,
+   "address": "720A Điện Biên Phủ, Phường Thạnh Mỹ Tây",
+   "phone": [
+    "(028) 3622 1166"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 12h, 13h - 16h30 (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h30, 16h30 - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 98,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Tâm Trí Sài Gòn",
+   "public": false,
+   "address": "171/3 Trường Chinh, Phường Đông Hưng Thuận",
+   "phone": [
+    "(028) 6255 7184"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 99,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Xuyên Á",
+   "public": false,
+   "address": "42 đường Phan Văn Khải, ấp Chợ, Xã Củ Chi",
+   "phone": [
+    "(028) 389 22115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h30, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 100,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đại học Y Dược TP. Hồ Chí Minh Cơ sở 1",
+   "public": true,
+   "address": "215 Hồng Bàng, Phường Chợ Lớn",
+   "phone": [
+    "(028) 3952 5372",
+    "(028) 3952 5705"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h30 - 16h30 Thứ 7: 7h - 11h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 101,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đại học Y Dược TP. Hồ Chí Minh Cơ sở 2",
+   "public": true,
+   "address": "201 Nguyễn Chí Thanh, Phường Chợ Lớn",
+   "phone": [
+    "(028) 3955 5549",
+    "(Máy lẻ 306/114)"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 6h30-11h30 13h-16h Thứ 7: 5h30- 11h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 102,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đại học Y Dược TP. Hồ Chí Minh Cơ sở 3",
+   "public": true,
+   "address": "221B Hoàng Văn Thụ, Phường Phú Nhuận",
+   "phone": [
+    "(028) 3842 0070"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6 :7h - 11h, 13h - 16h Thứ 7: 7h - 11h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 103,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện FV",
+   "public": false,
+   "address": "6 Nguyễn Lương Bằng, Phường Tân Mỹ",
+   "phone": [
+    "(028) 3511 3333"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 17h Thứ 7: 8h - 12h Cấp cứu: 24/7",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 104,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Gia An 115",
+   "public": false,
+   "address": "Số 5, đường 17A, khu phố 11, Phường An Lạc",
+   "phone": [
+    "(028) 6288 5886"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 105,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Hoàn Mỹ Sài Gòn",
+   "public": false,
+   "address": "60 - 60A Phan Xích Long, Phường Cầu Kiệu",
+   "phone": [
+    "(028) 3990 2468"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 12h30 - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 106,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Hùng Vương",
+   "public": true,
+   "address": "128 Hồng Bàng, Phường Chợ Lớn",
+   "phone": [
+    "(028) 3855 8532"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - CN : 8h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Không bảo lãnh trường hợp: Điều trị biến chứng thai sản, dọa sinh non, dưỡng thai"
+  },
+  {
+   "no": 107,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Lê Văn Thịnh (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": true,
+   "address": "Phòng A111, Tòa nhà A, 130 Lê Văn Thịnh, Phường Bình Trưng",
+   "phone": [
+    "(028) 5432 7888",
+    "(Máy lẻ 1150)"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 10h30, 14h - 15h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh trường hợp: Khám và điều trị tại khoa cấp cứu"
+  },
+  {
+   "no": 108,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Nhân dân Gia ĐỊnh Cơ sở 1",
+   "public": true,
+   "address": "01 Nơ Trang Long, Phường Gia Định",
+   "phone": [
+    "(028) 3841 2692"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: Thứ 2 - 6: 7h - 16h Ngoại trú: Thứ 2 - 6: 7h - 16h Thứ 7, CN: 7h - 12h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 109,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Nhân dân Gia Định Cơ sở 2",
+   "public": true,
+   "address": "125 Lê Lợi, Phường Bến Thành",
+   "phone": [
+    "(028) 3829 1711"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: Thứ 2 - 6: 7h - 16h Ngoại trú: Thứ 2 - 6: 7h - 16h Thứ 7, CN: 7h - 12h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 110,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Nhi Đồng 2",
+   "public": true,
+   "address": "14 Lý Tự Trọng, Phường Sài Gòn",
+   "phone": [
+    "(028) 3829 5723"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h - 17h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Cần chuẩn bị bản sao thẻ bảo hiểm và giấy tờ tùy thân (cùng các bản gốc để đối chiếu) khi sử dụng dịch vụ bảo lãnh"
+  },
+  {
+   "no": 111,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Nhi Đồng Thành Phố",
+   "public": true,
+   "address": "15 Võ Trần Chí, Xã Tân Nhựt",
+   "phone": [
+    "(028) 2253 6688"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h, 13h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 112,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Phụ sản Mekong",
+   "public": false,
+   "address": "243-243A-243B Hoàng Văn Thụ, Phường Tân Sơn Hòa",
+   "phone": [
+    "(028) 3844 2986",
+    "(028) 3844 2989"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 11h, 13h30 - 16h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 113,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Phụ sản Quốc tế Sài Gòn",
+   "public": false,
+   "address": "63 Bùi Thị Xuân, Phường Bến Thành",
+   "phone": [
+    "0899 909 269"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 20h CN, ngày lễ: 7h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 114,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Quân Y 175",
+   "public": true,
+   "address": "786 Nguyễn Kiệm, Phường Hạnh Thông",
+   "phone": [
+    "(028) 6289 0357"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 10h30, 13h30 - 15h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 115,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Quốc tế Carmel",
+   "public": false,
+   "address": "190 Trần Lựu, Phường Bình Trưng",
+   "phone": [
+    "(028) 3822 5635"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7 : 7h - 16h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 116,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Quốc tế City",
+   "public": false,
+   "address": "Số 3, đường 17A, Phường An Lạc",
+   "phone": [
+    "(028) 6280 3333"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 117,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Tai Mũi Họng Sài Gòn",
+   "public": false,
+   "address": "1-3 Trịnh Văn Cấn, Phường Bến Thành",
+   "phone": [
+    "(028) 3821 3456"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 19h30 CN: 8h -12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 118,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Tai Mũi Họng TP. Hồ Chí Minh Khoa khám bệnh theo yêu cầu",
+   "public": true,
+   "address": "153-155B Trần Quốc Thảo, Phường Nhiêu Lộc",
+   "phone": [
+    "(028) 3931 7381"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 10h, 13h30 - 15h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh trường hợp: Có chi phí không thuộc phạm vi bảo hiểm 3. Cần chuẩn bị bản sao thẻ bảo hiểm và giấy tờ tùy thân (cùng các bản gốc để đối chiếu) khi sử dụng dịch vụ bảo lãnh"
+  },
+  {
+   "no": 119,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Triều An",
+   "public": false,
+   "address": "425 Kinh Dương Vương, Phường An Lạc",
+   "phone": [
+    "(028) 3750 8888"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 16h Thứ 7 : 7h30 - 11h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 120,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Từ Dũ",
+   "public": true,
+   "address": "284 Cống Quỳnh, Phường Bến Thành",
+   "phone": [
+    "(028) 3952 6568"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h - 9h30, 13h - 15h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Không bảo lãnh trong trường hợp: Điều trị nội khoa"
+  },
+  {
+   "no": 121,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Vạn Hạnh",
+   "public": false,
+   "address": "781/B1 B3 B5 Lê Hồng Phong, Phường Hòa Hưng",
+   "phone": [
+    "(028) 3863 2553",
+    "(Máy lẻ 100)"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 12h, 13h - 19h CN: 7h - 11h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 122,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Vạn Hạnh Cơ sở Khu khám bệnh",
+   "public": false,
+   "address": "700 Sư Vạn Hạnh, Phường Hòa Hưng",
+   "phone": [
+    "(028) 3863 1369",
+    "(Máy lẻ 100)"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 12h, 13h - 19h CN: 7h - 11h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 123,
+   "area": "Hồ Chí Minh",
+   "name": "Viện Tim Thành phố Hồ Chí Minh",
+   "public": true,
+   "address": "04 Dương Quang Trung, Phường Hòa Hưng",
+   "phone": [
+    "(028) 3865 1586"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 12h, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 124,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Bệnh viện Đại Học Y Dược I",
+   "public": false,
+   "address": "20 Dương Quang Trung, Phường Hòa Hưng",
+   "phone": [
+    "1800 6023"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 12h, 13h - 16h30 Thứ 7: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 125,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Careplus Cơ sở Sài Gòn",
+   "public": false,
+   "address": "66-68 Nam Kỳ Khởi Nghĩa, Phường Sài Gòn",
+   "phone": [
+    "(028) 7305 4668"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 20h Thứ 7: 8h - 12h, 13h - 17h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 126,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Careplus Cơ sở Tân Bình",
+   "public": false,
+   "address": "107 Tân Hải, Phường Tân Bình",
+   "phone": [
+    "(028) 7300 3223"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 20h Thứ 7: 8h - 12h, 13h - 17h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 127,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Careplus Cơ sở Tân Mỹ",
+   "public": false,
+   "address": "Lầu 2, Tòa nhà Crescent Plaza, 105 Tôn Dật Tiên, Phường Tân Mỹ",
+   "phone": [
+    "(028) 7308 0088"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 20h Thứ 7: 8h - 12h, 13h - 17h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 128,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa An Khang",
+   "public": false,
+   "address": "184 -186 -188 Nguyễn Đình Chiểu, Phường Xuân Hòa",
+   "phone": [
+    "(028) 3930 2785"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 17h30 Thứ 7, CN: 7h30 - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 129,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa DHA Healthcare",
+   "public": false,
+   "address": "221 - 221Bis Nguyễn Thị Minh Khai, Phường Cầu Ông Lãnh",
+   "phone": [
+    "19001115"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 130,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Đại Phước",
+   "public": false,
+   "address": "829-829A đường Ba Tháng Hai, Phường Minh Phụng",
+   "phone": [
+    "(028) 3955 8999"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 19h30 13h30 - 20h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 131,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Hoa Sen (Lotus)",
+   "public": false,
+   "address": "Tầng 3, 22Bis Lê Thánh Tôn, Phường Sài Gòn",
+   "phone": [
+    "(028) 3827 0000",
+    "(028) 3829 9570"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 9h - 18h Thứ 7: 9h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 132,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Medlatec Hạnh Thông",
+   "public": false,
+   "address": "999-1003 đường Phan Văn Trị, Phường Hạnh Thông",
+   "phone": [
+    "1900 565 656"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 133,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Ngọc Minh",
+   "public": false,
+   "address": "262/4 Lạc Long Quân, Phường Bình Thới",
+   "phone": [
+    "1800 8074"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 6h - 20h CN: 6h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 134,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Quốc tế Hạnh Phúc",
+   "public": false,
+   "address": "L5-04,05,06, Tầng 5, Tòa nhà Estella, 88 Song Hành, Phường Bình Trưng",
+   "phone": [
+    "1900 6765"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 8h - 17h CN: 8h - 12h (chỉ bảo lãnh tại Khoa Nhi)",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 135,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Quốc tế Sài Gòn Cơ sở Lê Văn Lương",
+   "public": false,
+   "address": "441 Lê Văn Lương, Phường Tân Hưng",
+   "phone": [
+    "(028) 3821 3456"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 136,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Quốc tế Yersin",
+   "public": false,
+   "address": "10 Trương Định, Phường Xuân Hòa",
+   "phone": [
+    "(028) 3933 6688"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 12h,13h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 137,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Việt Gia",
+   "public": false,
+   "address": "166 Nguyễn Văn Thủ, Phường Tân Định",
+   "phone": [
+    "(028) 3911 8485",
+    "(028) 3911 5115"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 138,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Vigor Health",
+   "public": false,
+   "address": "100-102-102A-104 Trương Định, Phường Nhiêu Lộc",
+   "phone": [
+    "(028) 3911 5315"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 139,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Victoria HealthCare Cơ sở An Khánh",
+   "public": false,
+   "address": "37-39 Lương Định Của, Phường An Khánh",
+   "phone": [
+    "(028) 3910 4545"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 8h - 17h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 140,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Victoria HealthCare Cơ sở Phú Nhuận",
+   "public": false,
+   "address": "135A Nguyễn Văn Trỗi, Phường Phú Nhuận",
+   "phone": [
+    "(028) 3910 4545"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 8h - 17h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 141,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Victoria HealthCare Cơ sở Tân Định",
+   "public": false,
+   "address": "20-20Bis-22 Đinh Tiên Hoàng, Phường Tân Định",
+   "phone": [
+    "(028) 3910 4545"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 8h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 142,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Victoria HealthCare Cơ sở Tân Hưng",
+   "public": false,
+   "address": "1056 Nguyễn Văn Linh, Sky Garden 1, Phường Tân Hưng",
+   "phone": [
+    "(028) 3910 4545"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 8h - 17h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 143,
+   "area": "Hồ Chí Minh",
+   "name": "Trung tâm Điều trị Bệnh Hô hấp Phổi Việt",
+   "public": false,
+   "address": "20-22 Ngô Quyền, Phường Diên Hồng",
+   "phone": [
+    "(028) 7308 8999"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 144,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa 126",
+   "public": false,
+   "address": "126 Nguyễn Cư Trinh, Phường Cầu Ông Lãnh",
+   "phone": [
+    "(028) 3838 9660"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 20h CN: 8h - 16h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 145,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa 2000 Cơ sở An Đông",
+   "public": false,
+   "address": "502 Ngô Gia Tự, Phường An Đông",
+   "phone": [
+    "1900 888 642"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "8h - 12h, 13h30 - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 146,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa 2000 Cơ sở Cầu Ông Lãnh",
+   "public": false,
+   "address": "99 Hồ Hảo Hớn, Phường Cầu Ông Lãnh",
+   "phone": [
+    "1900 966 960"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "8h - 12h, 13h30 - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 147,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa 3-2 (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": false,
+   "address": "Số 74, đường 3-2, Phường Hòa Hưng",
+   "phone": [
+    "(028) 3862 7991"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h30 - 19h30 CN: 8h30 - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 148,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa AB Cơ sở Cộng Hòa",
+   "public": false,
+   "address": "167 Cộng Hòa, Phường Bảy Hiền",
+   "phone": [
+    "0328 888 017"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 149,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa AB Cơ sở Khánh Hội",
+   "public": false,
+   "address": "143B-143C Khánh Hội, Phường Vĩnh Hội",
+   "phone": [
+    "0328 888 045"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 150,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Ánh Sao Thành Phố",
+   "public": false,
+   "address": "2 Bis Công Trường Quốc Tế, Phường Xuân Hòa",
+   "phone": [
+    "(028) 3822 6222"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 19h 30 Thứ 7: 8h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 151,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Asean",
+   "public": false,
+   "address": "444 Hoàng Văn Thụ, Phường Cầu Kiệu",
+   "phone": [
+    "(028) 2216 0119"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7 : 9h - 19h CN: 9h - 13h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 152,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa BeDental Cơ sở Phó Đức Chính",
+   "public": false,
+   "address": "Số 55 Phó Đức Chính, Phường Bến Thành",
+   "phone": [
+    "0766 008 080"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h30 - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 153,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa German",
+   "public": false,
+   "address": "Tòa nhà An Phú 43 – 45 Thảo Điền, Phường An Khánh",
+   "phone": [
+    "0943 458 699"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 9h - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 154,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Kim Cơ sở Cộng Hòa",
+   "public": false,
+   "address": "304 Cộng Hòa, Phường Tân Bình",
+   "phone": [
+    "1800 6899"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 155,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Kim Cơ sở Lê Văn Sỹ",
+   "public": false,
+   "address": "345 Lê Văn Sỹ, Phường Nhiêu Lộc",
+   "phone": [
+    "1800 6899"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 156,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Kim Cơ sở Nguyễn Oanh",
+   "public": false,
+   "address": "02 Nguyễn Oanh, Phường Hạnh Thông",
+   "phone": [
+    "1800 6899"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 157,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Kim Cơ sở Phan Văn Trị",
+   "public": false,
+   "address": "366 A25- 366 A26 Phan Văn Trị, Phường An Nhơn",
+   "phone": [
+    "1800 6899"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 158,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Kim Cơ sở Thông Tây Hội",
+   "public": false,
+   "address": "605 Quang Trung, Phường Thông Tây Hội",
+   "phone": [
+    "1800 6899"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 159,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Lam Anh",
+   "public": false,
+   "address": "329 Cách Mạng Tháng 8, Phường Hòa Hưng",
+   "phone": [
+    "(028) 3862 7671"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 20h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 160,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Minh Khai",
+   "public": false,
+   "address": "199 Nguyễn Thị Minh Khai, Phường Cầu Ông Lãnh",
+   "phone": [
+    "(028) 3925 3701",
+    "(028) 3925 3399"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 161,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Nụ Cười",
+   "public": false,
+   "address": "112 Phan Đình Phùng, Phường Cầu Kiệu",
+   "phone": [
+    "(028) 3995 0848"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h30 - 11h30, 14h30 - 19h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 162,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Number one",
+   "public": false,
+   "address": "51 đường 3/2, Phường Vườn Lài",
+   "phone": [
+    "(028) 3929 0909"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 163,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Saido Cơ sở Phú Nhuận",
+   "public": false,
+   "address": "258 Huỳnh Văn Bánh, Phường Phú Nhuận",
+   "phone": [
+    "(028) 3997 3373"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 14h - 20h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 164,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Saido Cơ sở Tây Thạnh",
+   "public": false,
+   "address": "15 Dương Đúc Hiền, Phường Tây Thạnh",
+   "phone": [
+    "(028) 3997 3373"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 14h - 20h CN: 8h - 12h, 14h -17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 165,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Saint Paul Cơ sở Gia Định",
+   "public": false,
+   "address": "33 Xô Viết Nghệ Tĩnh, Phường Gia Định",
+   "phone": [
+    "(028) 3840 4707"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 166,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Saint Paul Cơ sở Tân Định",
+   "public": false,
+   "address": "18 Điện Biên Phủ, Phường Tân Định",
+   "phone": [
+    "(028) 3827 9449"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 167,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Sakura",
+   "public": false,
+   "address": "69 Lê Văn Thiêm, khu phố 3, Hưng Phước 3, Phường Tân Hưng",
+   "phone": [
+    "(028) 5415 6868"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 14h - 20h CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 168,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Thẩm mỹ Mai An",
+   "public": false,
+   "address": "330B Nguyễn Thị Thập, Phường Tân Hưng",
+   "phone": [
+    "(028) 3526 2822"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2-7: 8h-19h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 169,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Việt Giao Cơ sở Diên Hồng",
+   "public": false,
+   "address": "120 Ngô Quyền, Phường Diên Hồng",
+   "phone": [
+    "(028) 3855 6361"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h30 CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 170,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Việt Giao Cơ sở Xuân Hòa",
+   "public": false,
+   "address": "71 Phạm Ngọc Thạch, Phường Xuân Hòa",
+   "phone": [
+    "(028) 3820 4103"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h30 CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 171,
+   "area": "Tuyên Quang",
+   "name": "Bệnh viện Đa khoa Đức Minh",
+   "public": false,
+   "address": "22 đường Nguyễn Du, tổ dân phố 16, Phường Hà Giang 1",
+   "phone": [
+    "(0219) 6511 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN : 7h30 - 11h30, 13h30 - 17h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 172,
+   "area": "Tuyên Quang",
+   "name": "Bệnh viện Đa khoa Phương Bắc",
+   "public": false,
+   "address": "Tổ dân phố Tân Hà 4, Phường Minh Xuân",
+   "phone": [
+    "0865 525 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 173,
+   "area": "Lào Cai",
+   "name": "Phòng khám Đa khoa Hà Nội Lào Cai",
+   "public": false,
+   "address": "22 đường Chiềng On, Phường Cam đường",
+   "phone": [
+    "0867 585 366"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 12h, 13h30 - 16h30 Thứ 7 - CN: 13h30 - 16h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 174,
+   "area": "Sơn La",
+   "name": "Bệnh viện Đa khoa Cuộc Sống",
+   "public": false,
+   "address": "Bản Buổn, Phường Chiềng Cơi",
+   "phone": [
+    "(0212) 3857 268"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 11h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 175,
+   "area": "Lào Cai",
+   "name": "Bệnh viện Đa khoa Hữu Nghị 103",
+   "public": false,
+   "address": "Tổ dân phố Phúc An, đường Hòa Bình, Phường Yên Bái",
+   "phone": [
+    "(0216) 3812 129"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 176,
+   "area": "Thái Nguyên",
+   "name": "Bệnh viện A Thái Nguyên",
+   "public": true,
+   "address": "Đường Quang Trung, Phường Quyết Thắng",
+   "phone": [
+    "(0208) 3846 112"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 11h30, 13h - 17h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 177,
+   "area": "Thái Nguyên",
+   "name": "Bệnh viện TW Thái Nguyên Khoa khám chữa bệnh theo yêu cầu",
+   "public": true,
+   "address": "479 Lương Ngọc Quyến, Phường Phan Đình Phùng",
+   "phone": [
+    "(0208) 3754 886"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 178,
+   "area": "Bắc Ninh",
+   "name": "Bệnh viện Đa khoa Sông Thương (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": false,
+   "address": "258 Lê Lợi, Phường Bắc Giang",
+   "phone": [
+    "(0204) 3686 333"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h, 13h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 179,
+   "area": "Phú Thọ",
+   "name": "Bệnh viện Đa khoa Hùng Vương",
+   "public": false,
+   "address": "Khu Phượng Hùng 1, Xã Chí Đám",
+   "phone": [
+    "(0210) 3641 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 180,
+   "area": "Phú Thọ",
+   "name": "Bệnh viện Đa khoa tỉnh Phú Thọ",
+   "public": true,
+   "address": "Đường Nguyễn Tất Thành, Phường Việt Trì",
+   "phone": [
+    "(0210) 6551 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 181,
+   "area": "Phú Thọ",
+   "name": "Bệnh viện 74 TW",
+   "public": true,
+   "address": "Đường Triệu Thị Khoan Hòa, Phường Phúc Yên",
+   "phone": [
+    "(0211) 3502 029"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 182,
+   "area": "Phú Thọ",
+   "name": "Bệnh viện Đa khoa Vĩnh Phúc",
+   "public": true,
+   "address": "1 Tôn Thất Tùng, Phường Vĩnh Phúc",
+   "phone": [
+    "(0211) 3861 206"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: Mùa hè: 7h - 11h30, 13h30 - 17h Mùa đông: 7h30 - 11h30, 13h15 - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 183,
+   "area": "Phú Thọ",
+   "name": "Phòng khám Đa khoa Medlatec Vĩnh Phúc",
+   "public": false,
+   "address": "Đường Nguyễn Tất Thành, Phường Vĩnh Phúc",
+   "phone": [
+    "1900 565 656"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 184,
+   "area": "Quảng Ninh",
+   "name": "Bệnh viện Bãi Cháy",
+   "public": true,
+   "address": "Đường Hạ Long, Phường Việt Hưng",
+   "phone": [
+    "(0203) 3846 557"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 11h, 13h30 - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 185,
+   "area": "Quảng Ninh",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Hạ Long",
+   "public": false,
+   "address": "101A Lê Thánh Tông, Phường Hồng Gai",
+   "phone": [
+    "(0203) 3828 188"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 12h30 - 16h30 Thứ 7: 7h30 - 11h30 (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h30, 16h30 - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 186,
+   "area": "Quảng Ninh",
+   "name": "Bệnh viện Đa khoa Thành phố Quảng Ninh",
+   "public": true,
+   "address": "Phố Tuệ Tĩnh, Phường Hồng Gai",
+   "phone": [
+    "0819 092 288",
+    "1900 989 831"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6 : 7h - 12h, 13h15 - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 187,
+   "area": "Quảng Ninh",
+   "name": "Bệnh viện Việt Nam - Thụy Điển Uông Bí",
+   "public": true,
+   "address": "Đường Tuệ Tĩnh, Phường Uông Bí",
+   "phone": [
+    "(0203) 3854 037"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 6 :7h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 188,
+   "area": "Bắc Ninh",
+   "name": "Phòng khám Đa khoa Hoàn Mỹ",
+   "public": false,
+   "address": "469 Nguyễn Trãi, Phường Võ Cường",
+   "phone": [
+    "0388 514 997"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30 13h30 - 16h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 189,
+   "area": "Bắc Ninh",
+   "name": "Phòng khám Đa khoa Medlatec Bắc Ninh",
+   "public": false,
+   "address": "233 đường Nguyễn Văn Cừ, Phường Võ Cường",
+   "phone": [
+    "1900 565 656"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 190,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện VPMED Tân Hưng",
+   "public": false,
+   "address": "1 Tô Ngọc Vân, Phường Tân Hưng",
+   "phone": [
+    "0976 091 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 191,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Đa khoa Hồng Phúc",
+   "public": false,
+   "address": "5 Hồ Xuân Hương, Phường Hồng Bàng",
+   "phone": [
+    "0936 551 755"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Thu phí gửi hồ sơ"
+  },
+  {
+   "no": 192,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Đa khoa Quốc tế Hải Phòng",
+   "public": false,
+   "address": "124 Nguyễn Đức Cảnh, Phường Lê Chân",
+   "phone": [
+    "(0225) 3955 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "6h30 - 11h45, 13h30 - 16h30",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 193,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Hải Phòng",
+   "public": false,
+   "address": "Đường Bùi Viện, Phường An Biên",
+   "phone": [
+    "(0225) 7309 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 12h30 - 16h30 Thứ 7: 7h30 - 11h30 (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h30, 16h30 - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 194,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Đại học Y Hải Phòng",
+   "public": true,
+   "address": "225C Lạch Tray, Phường Gia Viên",
+   "phone": [
+    "(0225) 3732 988",
+    "(0225) 3736 285"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: Tháng 5 - 9: 7h - 11h30, 14h - 17h Tháng 10 - 4: 7h30 - 11h30, 14h -17h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 195,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Hữu Nghị Việt Tiệp Khám điều trị theo yêu cầu",
+   "public": true,
+   "address": "1 đường Nhà Thương, Phường Lê Chân",
+   "phone": [
+    "(0225) 3700 436"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "* Tháng 5 - 9: - Thứ 2 - 6: 7h - 11h30, 13h30 - 17h - Thứ 7- CN: 7h - 11h30 * Tháng 10 - 4: - Thứ 2 - 6: 7h30 - 12h, 13h30 - 17h - Thứ 7 - CN: 7h30 - 12h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc điều trị ngoại trú và chi phí thuốc sau ra viện 3. Không bảo lãnh trường hợp: Có chi phí không thuộc phạm vi bảo hiểm"
+  },
+  {
+   "no": 196,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Kiến An",
+   "public": true,
+   "address": "35 Trần Tất Văn, Phường Phù Liễn",
+   "phone": [
+    "0395 612 612"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 197,
+   "area": "Hải Phòng",
+   "name": "Bệnh viện Quốc tế Green",
+   "public": false,
+   "address": "738 Nguyễn Văn Linh, Phường An Biên",
+   "phone": [
+    "(0225) 3786 222"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 198,
+   "area": "Hải Phòng",
+   "name": "Viện Y học biển",
+   "public": true,
+   "address": "21 đường Võ Nguyên Giáp, Phường Lê Chân",
+   "phone": [
+    "(0225) 3519 251"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: 24/7 Ngoại trú: Thứ 2 - 6: 7h15 - 11h45, 13h15 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 199,
+   "area": "Hải Phòng",
+   "name": "Phòng khám Đa khoa Thu Cúc Cơ sở Hải Phòng",
+   "public": false,
+   "address": "Số 95 Nguyễn Lương Bằng, Phường Lê Thanh Nghị",
+   "phone": [
+    "0902 181 755"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 200,
+   "area": "Hưng Yên",
+   "name": "Bệnh viện Đa khoa Hưng Hà",
+   "public": false,
+   "address": "Đường Sơn Nam, Phường Sơn Lam",
+   "phone": [
+    "(0221) 3556 225"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Bệnh viện có thể thu phí sử dụng dịch vụ bảo lãnh"
+  },
+  {
+   "no": 201,
+   "area": "Ninh Bình",
+   "name": "Bệnh viện Bạch Mai Cơ sở Ninh Bình",
+   "public": true,
+   "address": "Phường Liêm Tuyền",
+   "phone": [
+    "0824 684 567",
+    "0986 894 571"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 12h, 13h - 16h30",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh chi phí thuốc điều trị ngoại trú và chi phí thuốc sau ra viện"
+  },
+  {
+   "no": 202,
+   "area": "Ninh Bình",
+   "name": "Bệnh viện Đa khoa Hà Nội Đồng Văn",
+   "public": false,
+   "address": "Lô TM3-TM4, tổ dân phố Đông Hải, Phường Duy Hà",
+   "phone": [
+    "(0226) 6275 555"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2- CN: 6h30 - 11h30, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 203,
+   "area": "Ninh Bình",
+   "name": "Phòng khám Đa khoa tư nhân Hoa Lư - Hà Nội",
+   "public": false,
+   "address": "44 đường Tuệ Tĩnh, phố Phúc Chỉnh 2, Phường Hoa Lư",
+   "phone": [
+    "(0229) 3893 212"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: - Tháng 4 -10: 7h - 11h, 14h - 17h30 - Tháng 11 - 3: 7h30 - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 204,
+   "area": "Thanh Hóa",
+   "name": "Bệnh viện Đa khoa Quốc tế Hợp Lực",
+   "public": false,
+   "address": "Nổ Giáp 1, Phường Đào Duy Từ",
+   "phone": [
+    "(0237) 2221 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: 24/7 Ngoại trú: Thứ 2 - CN: 7h - 11h, 13h - 16h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 205,
+   "area": "Thanh Hóa",
+   "name": "Phòng khám Đa khoa Medlatec Thanh Hóa",
+   "public": false,
+   "address": "12-14 Phạm Ngũ Lão, Phường Hạc Thành",
+   "phone": [
+    "0941 516 336"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 206,
+   "area": "Nghệ An",
+   "name": "Bệnh viện Đa khoa 115",
+   "public": false,
+   "address": "Khối Nghi Phú 2, Phường Vinh Phú",
+   "phone": [
+    "(0238) 3518 618"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2- 7: 8h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 207,
+   "area": "Nghệ An",
+   "name": "Bệnh viện Đa khoa Quang Khởi",
+   "public": false,
+   "address": "Khối Thịnh Mỹ, Phường Hoàng Mai",
+   "phone": [
+    "1900 9228"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 208,
+   "area": "Nghệ An",
+   "name": "Bệnh viện Đa khoa Quang Thành",
+   "public": false,
+   "address": "Km403 Quốc lộ 1A, thôn Hồng Tiến, Xã Quỳnh Lưu",
+   "phone": [
+    "0968 265 585"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: Thứ 2- 7: 6h45 - 17h30 Ngoại trú: Thứ 2 - CN: 6h45 - 17h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 209,
+   "area": "Nghệ An",
+   "name": "Bệnh viện Hoàn Mỹ Vinh",
+   "public": false,
+   "address": "99 đường Phạm Đình Toái, Phường Vinh Phú",
+   "phone": [
+    "(0238) 3968 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 12h, 13h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 210,
+   "area": "Nghệ An",
+   "name": "Bệnh viện Ngoại khoa 115 Nghệ An",
+   "public": false,
+   "address": "Khối Yên Nam, Phường Vinh Phú",
+   "phone": [
+    "(0238) 3518 618"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2- 7: 8h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 211,
+   "area": "Nghệ An",
+   "name": "Bệnh viện phổi Nghệ An",
+   "public": true,
+   "address": "Xóm Lương Đống, Xã Nghi Lộc",
+   "phone": [
+    "0966 421 414"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 15h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 212,
+   "area": "Hà Tĩnh",
+   "name": "Bệnh viện Đa khoa TTH Hà Tĩnh",
+   "public": false,
+   "address": "1 Ngô Quyền, Phường Trần Phú",
+   "phone": [
+    "0912 555 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 16h30, Thứ 7: 8h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 213,
+   "area": "Quảng Trị",
+   "name": "Bệnh viện Hữu Nghị Việt Nam - Cu Ba Đồng Hới Khoa điều trị theo yêu cầu",
+   "public": true,
+   "address": "Tổ dân phố 10, Phường Đồng Hới",
+   "phone": [
+    "(0232) 3822 413"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 11h; 13h30 - 16h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 214,
+   "area": "Quảng Trị",
+   "name": "Bệnh viện Đa khoa tỉnh Quảng Trị",
+   "public": true,
+   "address": "266 Hùng Vương, Phường Nam Đông Hà",
+   "phone": [
+    "(0233) 3850 987"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30; 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 215,
+   "area": "Quảng Trị",
+   "name": "Phòng khám Đa khoa Bác sĩ Hoàng Đức Dũng",
+   "public": false,
+   "address": "18B Lê Duẩn, Phường Đông Hà",
+   "phone": [
+    "(0233) 3851 300"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 11h, 13h30 - 17h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 216,
+   "area": "Huế",
+   "name": "Bệnh viện Chấn thương Chỉnh hình - Phẫu thuật tạo hình Huế",
+   "public": false,
+   "address": "102 Phạm Văn Đồng, Phường Vỹ Dạ",
+   "phone": [
+    "(0234) 3896 896"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 217,
+   "area": "Huế",
+   "name": "Bệnh viện TW Huế Trung tâm Điều trị theo yêu cầu và Quốc tế",
+   "public": true,
+   "address": "3 Ngô Quyền, Phường Thuận Hóa",
+   "phone": [
+    "(0234) 3890 888"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 11h, 13h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 218,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện 199 Bộ Công An",
+   "public": true,
+   "address": "216 đường Nguyễn Công Trứ, Phường An Hải",
+   "phone": [
+    "1900 986 868"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 219,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện C Đà Nẵng",
+   "public": true,
+   "address": "122 Hải Phòng, Phường Hải Châu",
+   "phone": [
+    "(0236) 3821 480",
+    "(0236) 3887 225"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - T6: 7h30 - 11h, 13h30 - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 220,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa Bình Dân",
+   "public": false,
+   "address": "376 Trần Cao Vân, Phường Thanh Khê",
+   "phone": [
+    "(0236) 7105 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 221,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa Gia đình",
+   "public": false,
+   "address": "73 Nguyễn Hữu thọ, Phường Hòa Cường",
+   "phone": [
+    "(0236) 3632 111"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 17h30 Thứ 7: 8h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 222,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Đà Nẵng",
+   "public": false,
+   "address": "Đường 30 Tháng 4, Khu dân cư số 4 Nguyễn Tri Phương, Phường Hòa Cường",
+   "phone": [
+    "(0236) 3711 111"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 8h - 12h, 13h - 17h Thứ 7: 8h - 12h (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 8h, 17h - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 223,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa Tâm Trí Đà Nẵng",
+   "public": false,
+   "address": "64 Cách Mạng Tháng Tám, Phường Cẩm Lệ",
+   "phone": [
+    "(0236) 3679 555"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h - 19h (từ 16h30 - 19h không áp dụng BHYT) Cấp cứu : 24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 224,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đà Nẵng Ngoại trú: Khoa điều trị yêu cầu và Quốc tế Nội trú: Toàn viện",
+   "public": true,
+   "address": "124 Hải Phòng, Phường Hải Châu",
+   "phone": [
+    "(0236) 3885 112",
+    "(0236) 3885 135"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 -11h30, 13h30 - 17h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 225,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Hoàn Mỹ Đà Nẵng",
+   "public": false,
+   "address": "291 Nguyễn Văn Linh, Phường Thanh Khê",
+   "phone": [
+    "(0236) 3 650 676"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 226,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Y học cổ truyền Thành phố Đà Nẵng",
+   "public": true,
+   "address": "Đường Đinh Gia Trinh, Phường Hòa Xuân",
+   "phone": [
+    "0905 658 333"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - T6: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 227,
+   "area": "Đà Nẵng",
+   "name": "Phòng khám 2 - Bệnh viện Y học cổ truyền Thành phố Đà Nẵng",
+   "public": true,
+   "address": "51 Trần Quốc Toản, Phường Hải Châu",
+   "phone": [
+    "0905 658 333"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - T6: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 228,
+   "area": "Đà Nẵng",
+   "name": "Trung tâm Bác sỹ Gia Đình Cẩm Lệ",
+   "public": false,
+   "address": "438 Cách Mạng Tháng 8, Phường Cẩm lệ",
+   "phone": [
+    "(0236) 3633 123"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 229,
+   "area": "Đà Nẵng",
+   "name": "Trung tâm Chẩn đoán Y khoa kỹ thuật cao Thiện Nhân Đà Nẵng",
+   "public": false,
+   "address": "276-278-280 Đống Đa, Phường Hải Châu",
+   "phone": [
+    "(0236) 3568 988"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h30, 12h30 - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 230,
+   "area": "Đà Nẵng",
+   "name": "Trung tâm y khoa Phúc Khang",
+   "public": false,
+   "address": "02 Lê Thanh Nghị, Phường Hòa Cường",
+   "phone": [
+    "(0236) 3815 115"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h30 - 17h CN: 7h - 11h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 231,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa Sài Gòn Hội An",
+   "public": false,
+   "address": "06 Phan Đình Phùng, Phường Hội An Tây",
+   "phone": [
+    "(0235) 3921 656"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Không áp dụng bảo lãnh tại khoa quốc tế"
+  },
+  {
+   "no": 232,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa tỉnh Quảng Nam",
+   "public": true,
+   "address": "1 Nguyễn Du, Phường Tam Kỳ",
+   "phone": [
+    "(0235) 3851 429"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "24/7",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 233,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đa khoa Vĩnh Đức",
+   "public": false,
+   "address": "Quốc lộ 1A, Phường Điện Bàn Đông",
+   "phone": [
+    "(0235) 2464 644"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: 24/7 Ngoại trú: Thứ 2 - 7: 7h15 - 11h30, 13h30 - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 234,
+   "area": "Đà Nẵng",
+   "name": "Bệnh viện Đại học Y khoa Phan Châu Trinh",
+   "public": false,
+   "address": "09 Nguyễn Gia Thiều, Phường Điện Bàn Đông",
+   "phone": [
+    "(0235) 3787 333"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 235,
+   "area": "Quảng Ngãi",
+   "name": "Phòng khám Thiện Nhân",
+   "public": false,
+   "address": "Số 168 Hùng Vương, Phường Nghĩa Lộ",
+   "phone": [
+    "0964 641 111"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h30, 13h - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 236,
+   "area": "Quảng Ngãi",
+   "name": "Bệnh viện Đa khoa Vạn Gia An",
+   "public": false,
+   "address": "407 (số cũ 153-155) Bà Triệu, Phường Kon Tum",
+   "phone": [
+    "(0260) 3889 999"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: 24/7 Ngoại trú: Thứ 2 - CN: 7h - 11h, 13h - 17h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 237,
+   "area": "Gia Lai",
+   "name": "Bệnh viện Bình Định",
+   "public": false,
+   "address": "39A Phạm Ngọc Thạch, Phường Quy Nhơn",
+   "phone": [
+    "(0256) 6276 868",
+    "1900 969 639"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h30 - 17h Thứ 7: 7h - 11h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 238,
+   "area": "Gia Lai",
+   "name": "Bệnh viện Phong - Da Liễu TW Quy Hòa",
+   "public": true,
+   "address": "05 Chế Lan Viên, Phường Quy Nhơn Nam",
+   "phone": [
+    "(0256) 3705 557"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 239,
+   "area": "Đắk Lắk",
+   "name": "Bệnh viện Việt Mỹ Phú Yên",
+   "public": false,
+   "address": "168 Trần Phú, Phường Tuy Hòa",
+   "phone": [
+    "(0257) 7309 168",
+    "(Máy lẻ 106)"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 12h, 13h30 - 15h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 240,
+   "area": "Khánh Hòa",
+   "name": "Bệnh viện 22-12",
+   "public": false,
+   "address": "34/4 Nguyễn Thiện Thuật, Phường Nha Trang",
+   "phone": [
+    "(0258) 3528 866"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 241,
+   "area": "Khánh Hòa",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Nha Trang",
+   "public": false,
+   "address": "42A Trần Phú, Tổ dân phố 1 Tây Sơn, Phường Nha Trang",
+   "phone": [
+    "(0258) 3900 168"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 12h30 - 16h30 Thứ 7: 7h30 - 11h30 (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h30, 16h30 - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 242,
+   "area": "Khánh Hòa",
+   "name": "Bệnh viện Đa khoa Sài Gòn - Nha Trang",
+   "public": false,
+   "address": "Lô 10, Khu đô thị Vĩnh Điềm Trung, Phường Tây Nha Trang",
+   "phone": [
+    "(0258) 3898 789"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 243,
+   "area": "Khánh Hòa",
+   "name": "Bệnh viện Tâm Trí Nha Trang",
+   "public": false,
+   "address": "57 - 59 Cao Thắng, Phường Nam Nha Trang",
+   "phone": [
+    "(0258) 3887 599",
+    "0908 898 735"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 12h30 - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 244,
+   "area": "Khánh Hòa",
+   "name": "Phòng khám Đa khoa Olympia",
+   "public": false,
+   "address": "60 Yersin, Phường Tây Nha Trang",
+   "phone": [
+    "(0258) 356 1818"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 11h30, 13h30 - 19h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 245,
+   "area": "Khánh Hòa",
+   "name": "Phòng khám Đa khoa Tín Đức",
+   "public": false,
+   "address": "69 Trần Quý Cáp, Phường Nha Trang",
+   "phone": [
+    "(0258) 3813 777"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 246,
+   "area": "Lâm Đồng",
+   "name": "Bệnh viện Đa khoa Hoàn Mỹ Đà Lạt",
+   "public": false,
+   "address": "Đồi Long Thọ, Phường Xuân Hương",
+   "phone": [
+    "(0263) 7303 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 16h CN: 7h - 11h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 247,
+   "area": "Khánh Hòa",
+   "name": "Bệnh viện Đa khoa Sài Gòn - Phan Rang",
+   "public": false,
+   "address": "5 Lê Hồng Phong, Phường Phan Rang",
+   "phone": [
+    "(0259) 3968 686"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 248,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Hoàn Mỹ Bình Phước",
+   "public": false,
+   "address": "Ấp 3, Phường Bình Phước",
+   "phone": [
+    "(0271) 3897 997"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 16h Thứ 7: 7h - 11h30",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 249,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Columbia Asia Bình Dương",
+   "public": false,
+   "address": "1A6/328, Khu phố Hòa Lân, Phường Thuận Giao",
+   "phone": [
+    "(0274) 381 9933"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "24/7",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 250,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Hoàn Hảo Cơ sở Dĩ An",
+   "public": false,
+   "address": "02 Kha Vạn Cân, Phường Dĩ An",
+   "phone": [
+    "(0274) 3725 959"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Nội trú: 24/7 Ngoại trú: Thứ 2 - 7: 7h30 - 11h30, 13h - 15h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 251,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Medic Bình Dương",
+   "public": false,
+   "address": "14A Nguyễn An Ninh, Phường Thủ Dầu Một",
+   "phone": [
+    "(0274) 3855 997"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 6h - 21h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 252,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Phương Chi",
+   "public": false,
+   "address": "Thửa đất số 172, tờ bản đồ DHC 20-6, đường DX 76, khu phố 2, Phường Chánh Hiệp",
+   "phone": [
+    "(0274) 3815 581"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h - 17h Thứ 7: 7h30 - 11h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 253,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Đa khoa Quốc tế Hạnh Phúc",
+   "public": false,
+   "address": "18 Đại lộ Bình Dương, Phường Bình Hòa",
+   "phone": [
+    "1900 6765"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 254,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Hoàn Mỹ Bình Dương",
+   "public": false,
+   "address": "45 Hồ Văn Cống, khu phố 4, Phường Chánh Hiệp",
+   "phone": [
+    "(0274) 3777 999"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 -11h30, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 255,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Mỹ Phước",
+   "public": false,
+   "address": "Đường TC3, Tổ 6, Khu phố An Phước, Phường Bến Cát",
+   "phone": [
+    "(0274) 3553 657"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h - 12h, 13h - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 256,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Quốc tế Becamex",
+   "public": false,
+   "address": "Đại lộ Bình Dương, khu Gò Cát, Phường Thái Liêu",
+   "phone": [
+    "(0274) 3681 681"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 12h, 13h - 15h30",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 257,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Sài Gòn Bình Dương",
+   "public": false,
+   "address": "39 Hồ Văn Cống, khu 4, Phường Chánh Hiệp",
+   "phone": [
+    "(0274) 3668 989",
+    "(Máy lẻ 112)"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 258,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Thuận Mỹ Bình Dương",
+   "public": false,
+   "address": "Thửa đất số 1093, tờ bản đồ DC11.2, khu phố Bình Phước B, Phường An Phú",
+   "phone": [
+    "1900 099 993"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 259,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Thuận Mỹ TDM",
+   "public": false,
+   "address": "152 Huỳnh Văn Cù, Phường Thủ Dầu Một",
+   "phone": [
+    "0866 606 714"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - CN: 7h - 16h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 260,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Bình Dương Cơ sở Lái Thiêu",
+   "public": false,
+   "address": "75 Nguyễn Văn Tiết, Phường Lái Thiêu",
+   "phone": [
+    "(0274) 366 2520",
+    "0912 062 727"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 12h, 13h30 - 20h30 CN: 8h - 12h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 261,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Bình Dương Cơ sở Phú Lợi",
+   "public": false,
+   "address": "494 - 496 Đại lộ Bình Dương, Phường Phú Lợi",
+   "phone": [
+    "0917 220 517"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 11h30h, 14h - 19h30 CN: 8h - 11h30h, 14h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 262,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Đa khoa Đồng Nai",
+   "public": true,
+   "address": "2 Đồng Khởi, Phường Tam Hiệp",
+   "phone": [
+    "(0251) 8825 609"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h, 13h - 16h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 263,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Đa khoa Thống Nhất - Đồng Nai",
+   "public": true,
+   "address": "234 Quốc lộ 1, Phường Long Bình",
+   "phone": [
+    "1900 234 595 (Máy",
+    "lẻ 2001)"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h30 - 15h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 264,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Đại học Y dược Shing Mark",
+   "public": false,
+   "address": "Quốc lộ 51, Phường Long Hưng",
+   "phone": [
+    "(0251) 3988 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 12h, 13h - 15h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "Ngoại trú: Không bảo lãnh tại khu VIP"
+  },
+  {
+   "no": 265,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Đồng Nai 2 Khu B",
+   "public": false,
+   "address": "2, Đồng Khởi, Phường Tam Hiệp",
+   "phone": [
+    "(0251) 8969 999",
+    "0908 304 115"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh trong trường hợp: - Sử dụng gói thai sản - Điều trị tại khoa cấp cứu và xuất viện trong vòng 24h"
+  },
+  {
+   "no": 266,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Hoàn Mỹ Đồng Nai",
+   "public": false,
+   "address": "Tầng 9, 1048A Phạm Văn Thuận, Phường Tam Hiệp",
+   "phone": [
+    "(0251) 3955 955"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 12h, 13h - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 267,
+   "area": "Đồng Nai",
+   "name": "Bệnh viện Thuận Mỹ ITO Đồng Nai",
+   "public": false,
+   "address": "F.99 đường Võ Thị Sáu, Phường Trấn Biên",
+   "phone": [
+    "(0251) 3918 569"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 6h30 - 11h30, 13h - 16h",
+   "insurance": "Nội trú: Áp dụng đồng thời Ngoại trú: Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 268,
+   "area": "Đồng Nai",
+   "name": "Phòng khám Đa khoa Y Sài Gòn Cơ sở Đồng Nai",
+   "public": false,
+   "address": "2/8, Khu phố 6, P. Tam Hiệp, Phường Tam Hiệp",
+   "phone": [
+    "(0251) 8823 344"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h30 - 11h, 13h30 - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 269,
+   "area": "Đồng Nai",
+   "name": "Nha khoa Vạn Thành Sài Gòn Cơ sở Biên Hoà 2",
+   "public": false,
+   "address": "17/11 đường Cách Mạng Tháng Tám, Phường Trấn Biên",
+   "phone": [
+    "(0251) 3847 186"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 11h30, 14h - 18h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Phòng khám chỉ tiếp nhận điều trị đối với khách hàng là người Việt Nam"
+  },
+  {
+   "no": 270,
+   "area": "Đồng Nai",
+   "name": "Nha khoa Vạn Thành Sài Gòn Cơ sở Định Quán",
+   "public": false,
+   "address": "45 phố 1, ấp 1, Xã Phú Lợi",
+   "phone": [
+    "(0251) 3616 186"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 8h - 11h30, 14h - 18h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Phòng khám chỉ tiếp nhận điều trị đối với khách hàng là người Việt Nam"
+  },
+  {
+   "no": 271,
+   "area": "Hồ Chí Minh",
+   "name": "Bệnh viện Bà Rịa",
+   "public": true,
+   "address": "686 Võ Văn Kiệt, Phường Tam Long",
+   "phone": [
+    "(0254) 3742 313"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 11h30, 13h30 -17h",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh ngoại trú 2. Không bảo lãnh trường hợp: - Tai nạn - Có chi phí không thuộc phạm vi bảo hiểm"
+  },
+  {
+   "no": 272,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Chuyên khoa Ngoại",
+   "public": false,
+   "address": "Tòa Nhà Trung Tâm Chăm Sóc Khách Hàng, Khu Công Nghiệp Mỹ Xuân A2, Phường Phú Mỹ",
+   "phone": [
+    "(0254) 3899 278"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 273,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Vạn Thành Sài Gòn",
+   "public": false,
+   "address": "306 đường Độc Lập, khu phố Quảng Phú, Phường Phú Mỹ",
+   "phone": [
+    "(0254) 3921 186"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h30 - 11h30, 13h30 - 18h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Phòng khám chỉ tiếp nhận điều trị đối với khách hàng là người Việt Nam"
+  },
+  {
+   "no": 274,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Vũng Tàu",
+   "public": false,
+   "address": "207 Nguyễn Văn Trỗi, Phường Vũng Tàu",
+   "phone": [
+    "(0254) 3550 699"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h30 - 17h CN: 7h - 11h30",
+   "insurance": "Áp dụng 1 trong 2",
+   "note": ""
+  },
+  {
+   "no": 275,
+   "area": "Hồ Chí Minh",
+   "name": "Phòng khám Đa khoa Y Sài Gòn Cơ sở Hồ Chí Minh",
+   "public": false,
+   "address": "408B Lê Hồng Phong, Phường Vũng Tàu",
+   "phone": [
+    "(0254) 3513 115"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 11h, 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 276,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Dr. Hùng",
+   "public": false,
+   "address": "235 đường 30/4, Phường Rạch Dừa",
+   "phone": [
+    "(0254) 6270 279"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 11h30, 14h - 20h30 CN: 8h - 11h30, 14h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 277,
+   "area": "Hồ Chí Minh",
+   "name": "Nha khoa Hoa Sứ",
+   "public": false,
+   "address": "54 Cô Giang, Phường Vũng Tàu",
+   "phone": [
+    "(0254) 3543 511",
+    "(0254) 3543 564"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 11h30, 14h - 20h30 CN: 8h - 11h30, 14h - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 278,
+   "area": "Đồng Tháp",
+   "name": "Bệnh viện Đa khoa Tâm Trí Đồng Tháp",
+   "public": false,
+   "address": "Số 700, đường 30/4, Phường Mỹ Ngãi",
+   "phone": [
+    "(0277) 3875 993"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h - 16h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 279,
+   "area": "Cần Thơ",
+   "name": "Bệnh viện Đa khoa Hoàn Mỹ Cửu Long",
+   "public": false,
+   "address": "Lô 20 đường Võ Nguyên Giáp, Phường Hưng Phú",
+   "phone": [
+    "(0292) 3917 901"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 6h30 - 16h CN: 6h30 - 11h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 280,
+   "area": "Cần Thơ",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Cần Thơ",
+   "public": false,
+   "address": "150A đường 3 tháng 2, Phường Ninh Kiều",
+   "phone": [
+    "(0292) 3683 003"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h - 16h Thứ 7: 7h - 12h (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h, 16h - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 281,
+   "area": "Cần Thơ",
+   "name": "Bệnh viện Đại học Nam Cần Thơ",
+   "public": false,
+   "address": "168 đường Song Hành, Quốc lộ 1A, Phường Cái Răng",
+   "phone": [
+    "0907 365 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": "1. Yêu cầu đặt cọc khi bảo lãnh 2. Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 282,
+   "area": "Cần Thơ",
+   "name": "Bệnh viện Phụ sản Thành phố Cần Thơ",
+   "public": true,
+   "address": "106 Cách Mạng Tháng Tám, Phường Cái Khế",
+   "phone": [
+    "(0292) 3764 838"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h -11h, 13h -17h Thứ 7 - CN: 7h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 283,
+   "area": "Cần Thơ",
+   "name": "Bệnh viện Quốc tế Phương Châu",
+   "public": false,
+   "address": "300 Nguyễn Văn Cừ, Phường Tân An",
+   "phone": [
+    "(0292) 2222 836"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 284,
+   "area": "Cần Thơ",
+   "name": "Phòng khám Đa khoa Medlatec Cần Thơ",
+   "public": false,
+   "address": "598 đường 30/04, Phường Tân An",
+   "phone": [
+    "0963 112 636",
+    "1900 565 656"
+   ],
+   "in": false,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - CN: 7h30 - 12h, 13h30 - 17h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 285,
+   "area": "Cần Thơ",
+   "name": "Nha khoa Sài Gòn Lê Nguyên Lâm",
+   "public": false,
+   "address": "251 Nguyễn Văn Cừ, Phường Cái Khế",
+   "phone": [
+    "(0292) 3899 104"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 8h - 20h CN: 8h - 19h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 286,
+   "area": "Cần Thơ",
+   "name": "Phòng khám Răng Hàm Mặt Sài Gòn Cần Thơ",
+   "public": false,
+   "address": "42 - 46 Võ Văn Kiệt, Phường Cái Khế",
+   "phone": [
+    "(0292) 3889 666"
+   ],
+   "in": false,
+   "out": false,
+   "dental": true,
+   "hours": "Thứ 2: 8h - 12h, 13h30 - 18h Thứ 3 - CN: 8h - 12h, 13h30 - 19h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 287,
+   "area": "Cần Thơ",
+   "name": "Bệnh viện Quốc tế Phương Châu Sóc Trăng",
+   "public": false,
+   "address": "373 đường Phú Lợi, Phường Phú Lợi",
+   "phone": [
+    "(0299) 3501 234"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 17h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 288,
+   "area": "Cà Mau",
+   "name": "Bệnh viện Đa khoa Thanh Vũ Medic Bạc Liêu",
+   "public": false,
+   "address": "02DN, đường tránh Quốc Lộ 1A, khóm 17, Phường Bạc Liêu",
+   "phone": [
+    "(0291) 3908 888"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "24/7",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Không bảo lãnh chi phí thuốc khi điều trị ngoại trú"
+  },
+  {
+   "no": 289,
+   "area": "An Giang",
+   "name": "Bệnh viện Đa khoa Quốc tế Vinmec Phú Quốc",
+   "public": false,
+   "address": "Khu Bãi Dài, Đặc khu Phú Quốc",
+   "phone": [
+    "(0297) 3985 588"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 12h30 - 16h30 Thứ 7: 7h30 - 11h30 (Khung giờ mở rộng - Bệnh viện hỗ trợ nhận bảo lãnh tùy trường hợp cụ thể: 6h - 7h30, 16h30 - 22h)",
+   "insurance": "Áp dụng đồng thời",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 290,
+   "area": "An Giang",
+   "name": "Phòng khám Đa khoa Quốc tế Vinmec Dương Đông",
+   "public": false,
+   "address": "114 đường Nguyễn Trung Trực, Khu phố 4, Đặc khu Phú Quốc",
+   "phone": [
+    "(0297) 3985 588"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 6: 7h30 - 11h30, 13h - 17h Thứ 7: 7h30 -11h30",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": "Yêu cầu đặt cọc khi bảo lãnh ngoại trú"
+  },
+  {
+   "no": 291,
+   "area": "Cà Mau",
+   "name": "Bệnh viện Hoàn Mỹ Minh Hải",
+   "public": false,
+   "address": "9 đường Lạc Long Quân-Âu Cơ, Khóm 2, Phường Tân Thành",
+   "phone": [
+    "(0290) 3575 859"
+   ],
+   "in": true,
+   "out": true,
+   "dental": true,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 12h30 - 16h CN: 7h - 12h",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 292,
+   "area": "Cà Mau",
+   "name": "Bệnh viện Medic Hòa Hảo Cà Mau",
+   "public": false,
+   "address": "320 Trần Hưng Đạo, Khóm 2, Phường Tân Thành",
+   "phone": [
+    "0945 626 115"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "Thứ 2 - 7: 7h - 11h30, 13h - 16h30",
+   "insurance": "Áp dụng đồng thời",
+   "note": ""
+  },
+  {
+   "no": 293,
+   "area": "Singapore",
+   "name": "Bệnh viện Gleneagles",
+   "public": false,
+   "address": "6A Napier Rd. Singapore 258500",
+   "phone": [
+    "(+65) 6473 7222"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "9h - 19h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 294,
+   "area": "Singapore",
+   "name": "Bệnh viện Mount Elizabeth",
+   "public": false,
+   "address": "3 Mount Elizabeth Singapore 228510",
+   "phone": [
+    "(+65) 6737 2666"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 295,
+   "area": "Singapore",
+   "name": "Bệnh viện Mount Elizabeth Novena",
+   "public": false,
+   "address": "38 Irrawaddy Road Singapore 329563",
+   "phone": [
+    "(+65) 6311 2288"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "8h - 22h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 296,
+   "area": "Singapore",
+   "name": "Bệnh viện Parkway East",
+   "public": false,
+   "address": "321 Joo Chiat Place Singapore 427990",
+   "phone": [
+    "(+65) 6344 7588"
+   ],
+   "in": true,
+   "out": false,
+   "dental": false,
+   "hours": "8h - 20h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 297,
+   "area": "Thái Lan",
+   "name": "Bệnh viện Piyavate",
+   "public": false,
+   "address": "998 Rimklongsamsen Road, Bangkapi, Huaywang, Bangkok 10310",
+   "phone": [
+    "(+66) 2625 6651"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "8h - 18h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 298,
+   "area": "Thái Lan",
+   "name": "Bệnh viện Quốc tế Bumrungrad (Tạm dừng bảo lãnh: Toàn bộ)",
+   "public": false,
+   "address": "33 Sukhumvit Road 3,Wattana, Bangkok 10110",
+   "phone": [
+    "(+66) 2662 5044"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "6h - 22h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 299,
+   "area": "Singapore",
+   "name": "Bệnh viện Raffles",
+   "public": false,
+   "address": "585 North Bridge Road, Singapore 188770",
+   "phone": [
+    "(+65) 6311 2288"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "8h - 22h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 300,
+   "area": "Thái Lan",
+   "name": "Bệnh viện Vejthani",
+   "public": false,
+   "address": "1 Ladprao Road 111, Klong- Chan Bangkapi, Bangkok 10240",
+   "phone": [
+    "(+66) 2734 0000"
+   ],
+   "in": true,
+   "out": true,
+   "dental": false,
+   "hours": "24/7",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  },
+  {
+   "no": 301,
+   "area": "Hong Kong",
+   "name": "Phòng khám Raffles - Sân bay Quốc tế Hong Kong",
+   "public": false,
+   "address": "Room 6T-009 and 6T-004, Level 6, Passenger Terminal Building One, Hong Kong International Airport",
+   "phone": [
+    "(+852) 2261 2626"
+   ],
+   "in": false,
+   "out": true,
+   "dental": false,
+   "hours": "8h - 22h",
+   "insurance": "Chỉ áp dụng bảo lãnh",
+   "note": ""
+  }
+ ]
+}
