@@ -454,7 +454,7 @@ document.addEventListener('visibilitychange', async () => {
 async function warmCache() {
   await navigator.serviceWorker.ready;
   const cache = await caches.open('sbh-vendor');
-  const files = ['tess/tesseract.min.js', 'tess/worker.min.js', 'tess/tesseract-core-simd-lstm.wasm.js', 'tess/vie.traineddata.gz', 'exceljs.min.js', 'pdf-lib.min.js', 'fontkit.umd.min.js', 'pdf.min.mjs', 'pdf.worker.min.mjs', 'DejaVuSans.ttf', 'DejaVuSans-Bold.ttf'];
+  const files = ['tess/tesseract.min.js', 'tess/worker.min.js', 'tess/tesseract-core-simd-lstm.js', 'tess/tesseract-core-simd-lstm.wasm', 'tess/vie.traineddata.gz', 'exceljs.min.js', 'pdf-lib.min.js', 'fontkit.umd.min.js', 'pdf.min.mjs', 'pdf.worker.min.mjs', 'DejaVuSans.ttf', 'DejaVuSans-Bold.ttf'];
   for (const f of files) { const url = new URL('vendor/' + f, location.href).href; if (!(await cache.match(url))) await cache.add(url).catch(() => {}); }
 }
 

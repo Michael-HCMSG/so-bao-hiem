@@ -28,10 +28,12 @@ async function pages(blob) {
   return [await toCanvas(img, img.width, img.height)];
 }
 
+// Chọn bộ đọc chữ: bản tăng tốc (SIMD) nếu điện thoại hỗ trợ, nếu không dùng bản thường.
+export const coreName = () => (WebAssembly.validate(new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,123,3,2,1,0,10,10,1,8,0,65,0,253,15,253,98,11])) ? 'tesseract-core-simd-lstm.js' : 'tesseract-core-lstm.js');
 export async function readText(blob, onProgress = () => {}) {
   await loadScript(base + 'tess/tesseract.min.js');
   const worker = await window.Tesseract.createWorker('vie', 1, {
-    workerPath: base + 'tess/worker.min.js', corePath: base + 'tess/', langPath: base + 'tess/', workerBlobURL: false,
+    workerPath: base + 'tess/worker.min.js', corePath: base + 'tess/' + coreName(), langPath: base + 'tess/', workerBlobURL: false,
     logger: (m) => m.status === 'recognizing text' && onProgress(m.progress),
   });
   try {
