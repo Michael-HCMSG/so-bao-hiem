@@ -49,16 +49,19 @@ export function classify(name) {
   return 'other';
 }
 
-const DX_SPECIAL = ['tăng huyết áp', 'cao huyết áp', 'đái tháo đường', 'tiểu đường', 'ung thư', 'khối u', 'u xơ', 'u nang', 'tim mạch', 'bệnh tim', 'mạch vành', 'đột quỵ', 'tai biến mạch', 'giãn tĩnh mạch', 'loét dạ dày', 'loét tá tràng', 'viêm gan', 'xơ gan', 'sỏi ', 'suy thận', 'viêm khớp mạn', 'thoái hóa cột sống', 'thoái hóa đốt sống', 'parkinson', 'alzheimer', 'tràn khí màng phổi', 'lupus',
-  'amidan', 'viêm va', 'vẹo vách ngăn', 'viêm tai giữa', 'viêm xoang', 'hen ', 'suyễn', 'tiền đình', 'polyp', 'thoát vị đĩa đệm', 'gút', 'gout', 'trĩ', 'ống cổ tay', 'rối loạn chuyển hóa', 'rối loạn lipid', 'dây chằng', 'sụn chêm'];
+// Định nghĩa 7 "Bệnh đặc biệt" và danh mục chờ 365 ngày (điểm loại trừ chung số 37) của Quy tắc 6028.
+const DX_SPECIAL = ['huyết áp', 'đái tháo đường', 'tiểu đường', 'ung thư', 'khối u', 'bướu', 'u xơ', 'u nang', 'u tuyến', 'u máu', 'tim mạch', 'bệnh tim', 'suy tim', 'van tim', 'rối loạn nhịp', 'mạch vành', 'nhồi máu', 'đột quỵ', 'tai biến mạch', 'giãn tĩnh mạch', 'suy tĩnh mạch', 'loét dạ dày', 'loét tá tràng', 'loét ruột', 'viêm gan', 'xơ gan', 'suy gan', 'sỏi ', 'thận hư', 'suy thận', 'chạy thận', 'lọc máu', 'thay máu', 'suy tủy', 'bệnh bạch cầu', 'bạch cầu cấp', 'bạch cầu mạn', 'viêm khớp mạn', 'viêm khớp mãn', 'thoái hóa cột sống', 'thoái hóa đốt sống', 'đục thủy tinh thể', 'parkinson', 'alzheimer', 'mất trí nhớ', 'sa sút trí tuệ', 'tràn khí màng phổi', 'lupus'];
+const DX_WAIT37 = ['amidan', 'viêm va', 'vẹo vách ngăn', 'viêm tai giữa', 'viêm xoang', 'viêm đa xoang', 'hen ', 'suyễn', 'tiền đình', 'polyp', 'pôlíp', 'thoát vị đĩa đệm', 'gút', 'gout', 'trĩ', 'ống cổ tay', 'rối loạn chuyển hóa', 'rối loạn lipid', 'dây chằng', 'sụn chêm'];
 const DX_EXCL = [
   [15, /lậu|giang mai|sùi mào gà|\bhpv\b|\bhiv\b|herpes sinh dục/], [16, /bẩm sinh|di truyền/], [17, /khám sức khỏe|tầm soát|tiêm (chủng|phòng)/], [18, /cận thị|viễn thị|loạn thị|lão thị|tật khúc xạ|đục thủy tinh|\blác\b/],
   [21, /thẩm mỹ/], [22, /mụn|nám|rụng tóc/], [25, /vô sinh|hiếm muộn/], [26, /suy dinh dưỡng|béo phì|còi xương/], [27, /mất ngủ|rối loạn giấc ngủ|trầm cảm|rối loạn lo âu|tự kỷ|tăng động|tâm thần|suy nhược|stress/],
 ];
 const wordHit = (text, w) => new RegExp('(^|[^\\p{L}])' + w.trim() + (w.endsWith(' ') ? '($|[^\\p{L}])' : ''), 'u').test(text);
+// Cùng một chữ có hai cách bỏ dấu (hoá / hóa, thuỷ / thủy): đưa về một kiểu trước khi so.
+const tone = (s) => s.replace(/oá/g, 'óa').replace(/oà/g, 'òa').replace(/uỷ/g, 'ủy').replace(/uỵ(?=$|[^\p{L}])/gu, 'ụy');
 export function screenDiagnosis(dx) {
-  const t = nfc(dx);
-  return { special: DX_SPECIAL.filter((w) => wordHit(t, w)).map((w) => w.trim()), exclusions: DX_EXCL.filter(([, re]) => re.test(t)).map(([n]) => n) };
+  const t = tone(nfc(dx)), hits = (list) => list.filter((w) => wordHit(t, tone(w))).map((w) => w.trim());
+  return { special: hits(DX_SPECIAL), wait37: hits(DX_WAIT37), exclusions: DX_EXCL.filter(([, re]) => re.test(t)).map(([n]) => n) };
 }
 
 export function eligibility(pack, member, condition, date) {
@@ -125,7 +128,8 @@ export function computeMember(pack, member, claims) {
     if (!el.ok) { warnings.push(el.reason); judged.forEach((j) => { j.d = 'deny'; j.why = el.reason; }); }
     const dx = screenDiagnosis(claim.diagnosis);
     if (dx.exclusions.length) warnings.push(`Chẩn đoán có thể thuộc điểm loại trừ ${dx.exclusions.join(', ')}: kiểm tra trước khi nộp`);
-    if (dx.special.length && (claim.condition || 'common') === 'common' && member.relation !== 'self') warnings.push(`"${dx.special[0]}" có thể thuộc nhóm chờ 365 ngày: chọn lại Loại bệnh nếu đúng`);
+    const waitHit = [...dx.special, ...dx.wait37];
+    if (waitHit.length && (claim.condition || 'common') === 'common' && member.relation !== 'self') warnings.push(`"${waitHit[0]}" có thể thuộc nhóm chờ 365 ngày: chọn lại Loại bệnh nếu đúng`);
     if (claim.type === 'dental' && claim.facilityKind === 'private') warnings.push('Nha khoa tư tại TP.HCM/Hà Nội: chỉ trả nếu thuộc hệ thống bảo lãnh của Bảo Việt');
     if (claim.type === 'outpatient' && judged.some((j) => j.cat === 'drug') && !claim.hasPrescription) warnings.push('Chưa đánh dấu có đơn thuốc: thuốc không có đơn không được trả');
 

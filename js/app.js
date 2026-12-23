@@ -6,7 +6,7 @@ import * as X from './export.js';
 import * as A from './extras.js';
 import * as C from './clinics.js';
 
-export const VERSION = '1.1.1';
+export const VERSION = '1.2.0';
 const { money, viDate, TYPES, CONDITIONS, CATS } = E;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -166,6 +166,24 @@ function records() {
     <button data-act="excel">Xuất chi phí ra Excel</button>`;
 }
 
+/* ---------- Định nghĩa ---------- */
+const hitAll = (q) => { const words = E.norm(q).split(' ').filter(Boolean); return (s) => { const t = ' ' + E.norm(s).replace(/[^a-z0-9]+/g, ' ') + ' '; return words.every((w) => t.includes(' ' + w)); }; };
+const pageBtn = (p) => (S.pack.pages?.[p] ? `<button type="button" data-act="rulepage" data-p="${p}">Xem trang gốc (trang ${p})</button>` : '');
+const defCard = (d, open) => `<details class="card" ${open ? 'open' : ''}><summary>${d.n}. ${esc(d.t)}</summary><p>${esc(d.a)}</p>${pageBtn(d.p)}</details>`;
+const hotCard = (h) => `<div class="card"><strong class="orange">${esc(h.t)}</strong><span>${esc(h.a)}</span><p class="small">${esc(h.self)}</p><p class="small"><b>${esc(h.rel)}</b></p>${pageBtn(h.p)}</div>`;
+function defResults(q) {
+  if (!q) return S.pack.definitions.map((d) => defCard(d)).join('');
+  const hit = hitAll(q), name = S.pack.definitions.filter((d) => hit(d.t)), rest = S.pack.definitions.filter((d) => !name.includes(d) && hit(d.a));
+  return [...name, ...rest].map((d, i) => defCard(d, i === 0)).join('') || '<div class="card">Không có định nghĩa nào chứa từ này.</div>';
+}
+function defPage() {
+  if (!S.pack) return home();
+  if (!S.pack.definitions) return '<h1>Định nghĩa</h1><div class="card">File gói quyền lợi đang dùng là bản cũ. Vào <a href="#/caidat">Cài đặt</a>, chọn "Nạp file gói mới" và chọn file gói bản 2.</div>';
+  return `<h1>Định nghĩa</h1><p class="small">Theo Quy tắc 6028. Câu chữ có rút gọn, khi tranh chấp hãy xem trang gốc.</p>
+    <h2>Cần lưu ý</h2>${S.pack.hot.map(hotCard).join('')}
+    <h2>Cả ${S.pack.definitions.length} định nghĩa</h2><label>Tìm<input data-defq placeholder="Gõ: nội trú, lần khám, tai nạn…" enterkeyhint="search"></label><div id="def-list">${defResults('')}</div>`;
+}
+
 /* ---------- Tra cứu, hỏi trước khi khám, AI ---------- */
 function search() {
   if (!S.pack) return home();
@@ -174,16 +192,19 @@ function search() {
   const topics = q ? S.pack.topics.filter((t) => hit(t.t + ' ' + t.a + ' ' + t.k)) : S.pack.topics;
   const excl = q ? S.pack.exclusions.filter((e) => hit(e.text)) : [];
   const found = q ? C.find(q).slice(0, 15) : [];
+  const defs = q ? (S.pack.definitions || []).filter((d) => hit(d.t)) : [];
   const clinics = q && !C.data && S.clinics ? S.clinics.filter((c) => hit(c)).slice(0, 15) : [];
   const V = { yes: ['Được trả', 'green'], no: ['Không trả', 'red'], cond: ['Có điều kiện', 'orange'], info: ['Thông tin', ''] };
   return `<h1>Tra cứu</h1>
     <form data-submit="search"><label>Từ khóa<input name="q" value="${esc(q)}" enterkeyhint="search"></label></form>
     <a class="btn" href="#/hoi">Hỏi trước khi đi khám</a>
+    <a class="btn" href="#/dn">Định nghĩa · Bệnh có sẵn, bệnh đặc biệt</a>
+    ${defs.length ? '<h2>Định nghĩa</h2>' + defs.map((d, i) => defCard(d, i === 0)).join('') : ''}
     ${topics.map((t) => `<div class="card"><strong>${esc(t.t)}</strong><span class="small ${V[t.v][1]}">${V[t.v][0]}</span><span>${esc(t.a)}</span><p class="small">${esc(t.s)}</p></div>`).join('')}
     ${excl.length ? '<h2>Điểm loại trừ liên quan</h2>' + excl.map((e) => `<div class="card"><strong class="red">Loại trừ ${e.n}</strong><span>${esc(e.text)}</span></div>`).join('') : ''}
     ${clinics.length ? `<h2>Trong danh sách phòng khám đã nạp</h2><div class="card">${clinics.map((c) => `<span>${esc(c)}</span>`).join('')}</div>` : ''}
     ${found.length ? '<h2>Phòng khám bảo lãnh</h2>' + found.map(C.card).join('') : ''}
-    ${q && !topics.length && !excl.length && !found.length ? '<div class="card">Không thấy trong bộ quy định. Hãy hỏi thêm bên dưới hoặc hỏi Bảo Việt.</div>' : ''}
+    ${q && !defs.length && !topics.length && !excl.length && !found.length ? '<div class="card">Không thấy trong bộ quy định. Hãy hỏi thêm bên dưới hoặc hỏi Bảo Việt.</div>' : ''}
     <details><summary>Cả 38 điểm loại trừ</summary><div class="card">${S.pack.exclusions.map((e) => `<p class="small"><b>${e.n}.</b> ${esc(e.text)}</p>`).join('')}</div></details>
     <form class="card" data-submit="ai"><strong>Hỏi AI</strong><label>Câu hỏi (không ghi tên, bệnh án)<textarea name="q">${esc(q)}</textarea></label><button name="go" value="claude">Hỏi Claude (chép câu hỏi)</button><button name="go" value="free">Hỏi AI miễn phí trong app</button><pre id="answer"></pre></form>
     <a class="btn" href="#/pk">Danh sách phòng khám bảo lãnh</a>`;
@@ -195,7 +216,7 @@ function ask() {
   const rows = E.limitRows(S.pack, calc(m).used), keys = a.condition === 'accident' ? ['accident'] : { outpatient: ['outpatient'], dental: ['dental', 'scaling', 'outpatient'], inpatient: ['inpatient', 'hosp', 'surgery'], antenatal: ['antenatal', 'outpatient'], maternityOut: ['maternityOut', 'outpatient'], physio: ['physioDays', 'outpatient'] }[a.type];
   return `<h1>Hỏi trước khi đi khám</h1>
     <form class="card" data-submit="ask"><label>Ai khám<select name="memberId">${memberOpts(a.memberId)}</select></label><label>Hình thức<select name="type">${opt(TYPES, a.type)}</select></label><label>Loại bệnh<select name="condition">${opt(CONDITIONS, a.condition)}</select></label>${field('Ngày đi', 'date', a.date, 'date')}${field('Bệnh hoặc dịch vụ (nếu biết)', 'dx', a.dx)}<button class="primary">Kiểm tra</button></form>
-    <div class="card"><strong class="${el.ok ? 'green' : 'red'}">${el.ok ? 'Đã qua thời gian chờ' : esc(el.reason)}</strong>${dx.special.length ? `<p class="small orange">"${esc(dx.special.join(', '))}" thuộc nhóm bệnh đặc biệt / chờ 365 ngày (người thân)</p>` : ''}${dx.exclusions.map((n) => `<p class="small red">Loại trừ ${n}: ${esc(S.pack.exclusions[n - 1].text)}</p>`).join('')}
+    <div class="card"><strong class="${el.ok ? 'green' : 'red'}">${el.ok ? 'Đã qua thời gian chờ' : esc(el.reason)}</strong>${dx.special.length ? `<p class="small orange">"${esc(dx.special.join(', '))}" thuộc nhóm bệnh đặc biệt (định nghĩa 7). ${m.relation === 'self' ? 'Nhân viên không phải chờ khi khám, nằm viện.' : 'Người thân chờ 365 ngày.'}</p>` : ''}${dx.wait37.length ? `<p class="small orange">"${esc(dx.wait37.join(', '))}" thuộc danh mục chờ 365 ngày (loại trừ số 37). ${m.relation === 'self' ? 'Nhân viên không phải chờ khi khám, nằm viện.' : 'Người thân chờ 365 ngày.'}</p>` : ''}${a.dx && m.relation !== 'self' ? '<p class="small">Nếu bệnh này đã được chẩn đoán trước ngày hiệu lực, hoặc có dấu hiệu trong 36 tháng trước đó, thì là <a href="#/dn">bệnh có sẵn</a> (chờ 365 ngày).</p>' : ''}${dx.exclusions.map((n) => `<p class="small red">Loại trừ ${n}: ${esc(S.pack.exclusions[n - 1].text)}</p>`).join('')}
     ${rows.filter((r) => keys.includes(r.key)).map((r) => `<div class="row"><span>${r.label}</span><strong>${r.unit === 'day' ? r.left + ' ngày' : money(r.left)}</strong></div>`).join('')}${a.type === 'dental' ? '<p class="small">TP.HCM, Hà Nội: khoa răng bệnh viện hoặc nha khoa trong hệ thống bảo lãnh.</p>' : ''}</div>
     <div class="card"><strong>Cần mang về</strong>${docList(a).map((d) => `<span>• ${esc(d)}</span>`).join('')}</div>
     <div class="card"><strong>Trình tự</strong><span>1. ${a.type === 'inpatient' ? 'Đưa thẻ bảo lãnh và CCCD/giấy khai sinh tại bệnh viện trong hệ thống.' : 'Khám, nhờ bác sĩ ghi rõ chẩn đoán trên đơn.'}</span><span>2. Lấy hóa đơn điện tử ngay khi trả tiền.</span><span>3. Chụp toàn bộ giấy tờ vào app.</span><span>4. Nộp Bảo Việt trong 1 năm (từ 3.000.000đ trở xuống nộp được qua BaoViet Direct).</span></div>`;
@@ -247,13 +268,14 @@ async function render() {
   else if (page === 'hoso') html = id ? claimPage(id) : records();
   else if (page === 'tracuu') html = search();
   else if (page === 'hoi') html = ask();
+  else if (page === 'dn') html = defPage();
   else if (page === 'bhyt') html = bhytPage();
   else if (page === 'pk') html = C.page();
   else if (page === 'caidat') html = await settings();
   else html = home();
   view.innerHTML = html;
   const nav = [['', 'Trang chủ'], ['tracuu', 'Tra cứu'], ['chup', 'Chụp'], ['hoso', 'Hồ sơ'], ['bhyt', 'BHYT']];
-  $('#nav').innerHTML = S.locked ? '' : nav.map(([p, t]) => (p === 'chup' ? `<a href="#/chung-tu" data-act="new">${t}</a>` : `<a href="#/${p}" class="${page === p ? 'on' : ''}">${t}</a>`)).join('');
+  $('#nav').innerHTML = S.locked ? '' : nav.map(([p, t]) => (p === 'chup' ? `<a href="#/chung-tu" data-act="new">${t}</a>` : `<a href="#/${p}" class="${page === p || (page === 'dn' && p === 'tracuu') ? 'on' : ''}">${t}</a>`)).join('');
 }
 window.addEventListener('hashchange', () => { render(); scrollTo(0, 0); autoClinics(); });
 // Mở màn hình Phòng khám thì tự kiểm tra bản mới (mỗi lần mở app một lần).
@@ -264,6 +286,7 @@ async function autoClinics() {
   try { if (await C.update()) { if (location.hash === '#/pk') await render(); toast('Đã cập nhật danh sách phòng khám'); } } catch (e) { checked = false; toast(e.message); }
 }
 document.addEventListener('input', (e) => {
+  if (e.target.hasAttribute('data-defq')) { $('#def-list').innerHTML = defResults(e.target.value); return; }
   const k = e.target.dataset.clinic;
   if (!k) return;
   C.filter[k] = e.target.value;
@@ -342,6 +365,12 @@ const acts = {
     const url = URL.createObjectURL(f.blob), box = document.createElement('div');
     box.id = 'viewer'; box.innerHTML = `<button type="button">Đóng</button><img src="${url}" alt="${esc(f.name)}">`;
     box.firstChild.onclick = () => { box.remove(); URL.revokeObjectURL(url); };
+    document.body.append(box);
+  },
+  rulepage(el) {
+    const box = document.createElement('div');
+    box.id = 'viewer'; box.innerHTML = `<button type="button">Đóng</button><img src="${S.pack.pages[el.dataset.p]}" alt="Trang ${el.dataset.p} của Quy tắc">`;
+    box.firstChild.onclick = () => box.remove();
     document.body.append(box);
   },
   related(el) {
