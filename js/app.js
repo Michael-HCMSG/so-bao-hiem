@@ -7,7 +7,7 @@ import * as A from './extras.js';
 import * as C from './clinics.js';
 import * as PJ from './pjico.js';
 
-export const VERSION = '1.3.0';
+export const VERSION = '1.4.0';
 const { money, viDate, TYPES, CONDITIONS, CATS } = E;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

@@ -8,7 +8,7 @@ import * as A from './extras.js';
 
 const { money, viDate, CATS, addDays, daysBetween, norm } = E;
 let H; // các hàm dùng chung do app.js đưa vào
-let pack = null, me = {}, draft = null, ready = null;
+let pack = null, me = {}, draft = null, ready = null, lang = 'vi';
 const clinic = { q: '', city: 'Ho Chi Minh', list: 'network' };
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const digits = (s) => +String(s ?? '').replace(/\D/g, '') || 0;
@@ -16,6 +16,7 @@ const digits = (s) => +String(s ?? '').replace(/\D/g, '') || 0;
 export async function load() {
   pack = await db.getKV('pjicoPack', null);
   me = await db.getKV('pjicoProfile', {});
+  lang = await db.getKV('pjLang', 'vi');
 }
 export async function importPack(p) {
   if (!p.limits || !p.forms) throw new Error('File gói PJICO bị thiếu dữ liệu');
@@ -195,11 +196,18 @@ function cardPage() {
 }
 
 /* ---------- Tra cứu ---------- */
+const en = () => lang === 'en';
+const langBar = () => `<div class="grid2"><button class="${en() ? '' : 'primary'}" data-act="pj-lang" data-to="vi">Tiếng Việt</button><button class="${en() ? 'primary' : ''}" data-act="pj-lang" data-to="en">English</button></div>`;
+const GROUP_EN = { 'Tai nạn': 'Accident', 'Nằm viện và tử vong/thương tật do bệnh': 'Hospitalization, death and disablement by illness', 'Thai sản': 'Maternity', 'Ngoại trú và răng': 'Outpatient and dental' };
+const place = (s) => (en() ? s : pack.clinics.cityVi?.[s] || s);
+const remark = (i) => (en() ? pack.clinics.remarksEn || pack.clinics.remarks : pack.clinics.remarksVi || pack.clinics.remarks)[i] || '';
+// Ghi chú nêu đích danh khách có bảo hiểm gốc PJICO không được bảo lãnh.
+const noPjico = (i) => /original insurer[^.]{0,90}pjico/i.test(pack.clinics.remarks[i] || '');
 const hit = (q) => { const words = norm(q).split(' ').filter(Boolean); return (s) => { const t = ' ' + norm(s).replace(/[^a-z0-9]+/g, ' '); return words.every((w) => t.includes(' ' + w)); }; };
 function benefitList(q) {
   const list = q ? pack.benefits.filter((b) => hit(q)([b.g, b.vi, b.en].join(' '))) : pack.benefits;
   const groups = list.reduce((g, b) => ((g[b.g] ||= []).push(b), g), {});
-  return Object.entries(groups).map(([g, v]) => `<h2>${esc(g)}</h2>` + card(v.map((b) => `<div class="item">${line(esc(b.vi), esc(b.v))}<p class="small">${esc(b.en)}</p></div>`).join(''))).join('') || card('Không thấy quyền lợi có từ này.');
+  return Object.entries(groups).map(([g, v]) => `<h2>${esc(en() ? GROUP_EN[g] || g : g)}</h2>` + card(v.map((b) => `<div class="item">${line(esc(en() ? b.en : b.vi), esc((en() && b.vEn) || b.v))}</div>`).join(''))).join('') || card('Không thấy quyền lợi có từ này.');
 }
 const PROCESS = [
   ['Bảo lãnh viện phí', 'Đưa thẻ và CCCD ở quầy bảo hiểm tư nhân trước khi khám. Ngoại trú chờ khoảng 30 phút, nội trú 24 giờ. Không bảo lãnh: điều trị tai nạn, ngoài giờ quầy, thiếu thẻ hoặc giấy tờ, chi phí trước nhập viện và tái khám sau ra viện, dưỡng nhi, chi phí theo yêu cầu, trợ cấp.'],
@@ -210,7 +218,7 @@ const PROCESS = [
   ['Điều app chưa biết', 'Điểm loại trừ, thời gian chờ, bảng tỷ lệ thương tật, hạn cuối nộp hồ sơ. Các tài liệu đã nhận không nêu.'],
 ];
 function searchPage() {
-  return `<h1>Tra quyền lợi PJICO</h1><input data-pj="q" aria-label="Tìm quyền lợi" placeholder="Ví dụ: răng, sinh mổ, trợ cấp">
+  return `<h1>Tra quyền lợi PJICO</h1>${langBar()}<input data-pj="q" aria-label="Tìm quyền lợi" placeholder="Ví dụ: răng, sinh mổ, trợ cấp">
     <div id="pj-benefits" style="display:flex;flex-direction:column;gap:10px">${benefitList('')}</div>
     <h2>Quy trình và liên hệ</h2>${PROCESS.map(([t, a]) => `<details class="card"><summary>${t}</summary><p>${esc(a)}</p></details>`).join('')}
     <form class="card" data-submit="pj-ask"><strong>Hỏi Claude</strong>${area('Câu hỏi (không ghi tên, số thẻ)', 'q', '')}<button>Chép câu hỏi và mở Claude</button><pre id="answer"></pre></form>`;
@@ -223,15 +231,16 @@ function clinicResults() {
   const other = clinic.q ? C[bad ? 'network' : 'excluded'].filter((r) => ok([r[0], r[1], r[2]].join(' '))).length : 0;
   return `<p class="small">${list.length} cơ sở${list.length > 60 ? ', hiện 60 đầu tiên. Gõ tên hoặc quận để thu hẹp.' : ''}</p>
     ${other ? `<p class="small orange">Danh sách ${bad ? 'bảo lãnh' : 'LOẠI TRỪ'} có ${other} cơ sở khớp từ này, hãy xem cả hai.</p>` : ''}
-    ${list.slice(0, 60).map((r) => card(`<strong class="${bad ? 'red' : ''}">${esc(r[0])}</strong><span class="small">${esc([r[1], r[2], r[3], r[4]].filter(Boolean).join(', '))}</span>${C.remarks[r[5]] ? `<p class="small orange">${esc(C.remarks[r[5]])}</p>` : ''}`)).join('')}`;
+    ${list.slice(0, 60).map((r) => card(`<strong class="${bad ? 'red' : ''}">${esc(r[0])}</strong><span class="small">${esc([r[1], r[2], place(r[3]), place(r[4])].filter(Boolean).join(', '))}</span>${noPjico(r[5]) ? `<p class="small red"><b>${en() ? 'No direct billing for PJICO customers' : 'KHÔNG bảo lãnh cho khách PJICO'}</b></p>` : ''}${remark(r[5]) ? `<p class="small orange">${esc(remark(r[5]))}</p>` : ''}`)).join('')}`;
 }
 function clinicPage() {
   const cities = [...new Set(pack.clinics.network.map((r) => r[3]).filter(Boolean))].sort();
   return `<h1>Phòng khám PJICO</h1><p class="small">Danh sách xuất từ app Fullerton ngày 26/12/2026. Xem app Fullerton để có bản mới nhất.</p>
+    ${langBar()}${pack.clinics.remarksVi ? '' : '<p class="small red">File gói trên máy chưa có bản tiếng Việt. Vào Cài đặt, nạp file gói PJICO mới.</p>'}
     <div class="grid2"><button class="${clinic.list === 'network' ? 'primary' : ''}" data-act="pj-list" data-to="network">Bảo lãnh (${pack.clinics.network.length})</button><button class="${clinic.list === 'excluded' ? 'primary' : ''}" data-act="pj-list" data-to="excluded">Loại trừ (${pack.clinics.excluded.length})</button></div>
     ${clinic.list === 'excluded' ? '<p class="small red">Danh sách không bảo hiểm: khám tại đây có thể không được trả.</p>' : ''}
     <label>Tìm theo tên, địa chỉ, quận<input data-pj="clinic" value="${esc(clinic.q)}" placeholder="Ví dụ: vinmec, tan binh"></label>
-    <label>Tỉnh, thành<select data-change="pj-city"><option value="">Tất cả</option>${cities.map((c) => `<option ${c === clinic.city ? 'selected' : ''}>${esc(c)}</option>`).join('')}</select></label>
+    <label>Tỉnh, thành<select data-change="pj-city"><option value="">Tất cả</option>${cities.map((c) => `<option value="${esc(c)}" ${c === clinic.city ? 'selected' : ''}>${esc(place(c))}</option>`).join('')}</select></label>
     <div id="pj-clinics" style="display:flex;flex-direction:column;gap:10px">${clinicResults()}</div>`;
 }
 
@@ -313,6 +322,7 @@ export const acts = {
     $('#related').innerHTML = list.map((x) => (x.ins === 'pjico' ? claimCard(x) : `<a class="card" href="#/hoso/${x.id}"><strong>${esc(x.diagnosis)}</strong><span class="small">${viDate(x.date)} · Bảo Việt</span></a>`)).join('') || '<p class="small">Chưa thấy hồ sơ cũ liên quan.</p>';
   },
   async 'pj-del'(el) { if (!confirm('Xóa hồ sơ này?')) return; await db.remove('claims', el.dataset.id); await H.reload(); H.go('#/pj/hs'); },
+  async 'pj-lang'(el) { lang = el.dataset.to; await db.setKV('pjLang', lang); return redraw(); },
   'pj-list': (el) => { clinic.list = el.dataset.to; clinic.city = el.dataset.to === 'excluded' ? '' : 'Ho Chi Minh'; return redraw(); },
   'pj-remind': () => X.calendar([-14, -7, -2].map((n) => ({ date: addDays(me.deadline, n), title: `Còn ${-n} ngày nộp hồ sơ bảo hiểm` })).filter((e) => e.date >= H.today()).concat({ date: me.deadline, title: 'Hôm nay là hạn nộp hồ sơ bảo hiểm' })),
   async 'pj-excel'() {
