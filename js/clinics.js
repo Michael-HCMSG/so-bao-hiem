@@ -1,12 +1,12 @@
 // Danh sách phòng khám bảo lãnh: tải bản mới nhất từ kho của app, lưu trên máy để xem cả khi mất mạng.
 import * as db from './db.js';
+import * as SM from './smart.js';
 
 // Trình duyệt không cho lấy thẳng từ web Bảo Việt, nên GitHub tải hằng ngày và app đọc bản sao này.
 const [owner, repo] = location.hostname.endsWith('.github.io') ? [location.hostname.split('.')[0], location.pathname.split('/')[1]] : ['michael-hcmsg', 'so-bao-hiem'];
 export const DATA_URL = `https://raw.githubusercontent.com/${owner}/${repo}/main/data/`;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const norm = (s) => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^a-z0-9]+/g, ' ');
 const vi = (d) => (d ? d.split('-').reverse().join('/') : 'không rõ');
 
 export let data = null;
@@ -23,11 +23,10 @@ export async function update() {
 }
 
 export function find(q, area = '', kind = '') {
-  const words = norm(q).split(' ').filter(Boolean);
-  return (data?.items || []).filter((c) => {
-    const t = ' ' + norm([c.name, c.address, c.area].join(' '));
-    return (!area || c.area === area) && (!kind || c[kind]) && words.every((w) => t.includes(' ' + w));
-  });
+  const s = SM.parse(q);
+  const tooth = s.concepts.length === 1 && s.concepts[0].id === 'tooth';
+  return (data?.items || []).filter((c) => (!area || c.area === area) && (!kind || c[kind])
+    && (s.empty || s.clinic(tooth && c.dental ? c.name + ' nha khoa' : c.name, c.address + ' ' + c.area)));
 }
 
 export function card(c) {

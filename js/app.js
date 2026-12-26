@@ -6,8 +6,9 @@ import * as X from './export.js';
 import * as A from './extras.js';
 import * as C from './clinics.js';
 import * as PJ from './pjico.js';
+import * as SM from './smart.js';
 
-export const VERSION = '1.4.0';
+export const VERSION = '1.5.0';
 const { money, viDate, TYPES, CONDITIONS, CATS } = E;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -192,16 +193,17 @@ function defPage() {
 /* ---------- Tra cứu, hỏi trước khi khám, AI ---------- */
 function search() {
   if (!S.pack) return home();
-  const q = S.q || '', nq = E.norm(q), words = nq.split(' ').filter(Boolean);
-  const hit = (s) => { const t = ' ' + E.norm(s).replace(/[^a-z0-9]+/g, ' ') + ' '; return words.every((w) => t.includes(' ' + w)); };
+  const q = S.q || '', sm = SM.parse(q), hit = sm.test;
   const topics = q ? S.pack.topics.filter((t) => hit(t.t + ' ' + t.a + ' ' + t.k)) : S.pack.topics;
   const excl = q ? S.pack.exclusions.filter((e) => hit(e.text)) : [];
-  const found = q ? C.find(q).slice(0, 15) : [];
+  const inArea = (c) => (c.area === C.filter.area ? 0 : 1);
+  const found = q ? C.find(q).sort((a, b) => inArea(a) - inArea(b)).slice(0, 15) : [];
   const defs = q ? (S.pack.definitions || []).filter((d) => hit(d.t)) : [];
-  const clinics = q && !C.data && S.clinics ? S.clinics.filter((c) => hit(c)).slice(0, 15) : [];
+  const clinics = q && !C.data && S.clinics ? S.clinics.filter((c) => sm.clinic(c)).slice(0, 15) : [];
   const V = { yes: ['Được trả', 'green'], no: ['Không trả', 'red'], cond: ['Có điều kiện', 'orange'], info: ['Thông tin', ''] };
   return `<h1>Tra cứu</h1>
-    <form data-submit="search"><label>Từ khóa<input name="q" value="${esc(q)}" enterkeyhint="search"></label></form>
+    <form data-submit="search"><label>Tìm mọi thứ, rồi bấm tìm trên bàn phím<input name="q" value="${esc(q)}" placeholder="Ví dụ: khám mắt, sinh mổ, nộp hồ sơ" enterkeyhint="search"></label></form>
+    ${q && sm.concepts.length ? `<p class="small">${esc(SM.explain(sm))}</p>` : ''}
     <a class="btn" href="#/hoi">Hỏi trước khi đi khám</a>
     <a class="btn" href="#/dn">Định nghĩa · Bệnh có sẵn, bệnh đặc biệt</a>
     ${defs.length ? '<h2>Định nghĩa</h2>' + defs.map((d, i) => defCard(d, i === 0)).join('') : ''}

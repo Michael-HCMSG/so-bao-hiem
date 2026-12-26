@@ -1,5 +1,6 @@
 // Màn hình hợp đồng PJICO. Tách riêng để không đụng vào dữ liệu và cách tính của Bảo Việt.
 import * as db from './db.js';
+import * as SM from './smart.js';
 import * as E from './engine.js';
 import * as P from './pjico-engine.js';
 import * as ocr from './ocr.js';
@@ -203,11 +204,33 @@ const place = (s) => (en() ? s : pack.clinics.cityVi?.[s] || s);
 const remark = (i) => (en() ? pack.clinics.remarksEn || pack.clinics.remarks : pack.clinics.remarksVi || pack.clinics.remarks)[i] || '';
 // Ghi chú nêu đích danh khách có bảo hiểm gốc PJICO không được bảo lãnh.
 const noPjico = (i) => /original insurer[^.]{0,90}pjico/i.test(pack.clinics.remarks[i] || '');
-const hit = (q) => { const words = norm(q).split(' ').filter(Boolean); return (s) => { const t = ' ' + norm(s).replace(/[^a-z0-9]+/g, ' '); return words.every((w) => t.includes(' ' + w)); }; };
 function benefitList(q) {
-  const list = q ? pack.benefits.filter((b) => hit(q)([b.g, b.vi, b.en].join(' '))) : pack.benefits;
+  const list = q ? pack.benefits.filter((b) => SM.parse(q).test([b.g, b.vi, b.en].join(' '))) : pack.benefits;
+  return benefitCards(list) || card('Không thấy quyền lợi có từ này.');
+}
+function benefitCards(list) {
   const groups = list.reduce((g, b) => ((g[b.g] ||= []).push(b), g), {});
-  return Object.entries(groups).map(([g, v]) => `<h2>${esc(en() ? GROUP_EN[g] || g : g)}</h2>` + card(v.map((b) => `<div class="item">${line(esc(en() ? b.en : b.vi), esc((en() && b.vEn) || b.v))}</div>`).join(''))).join('') || card('Không thấy quyền lợi có từ này.');
+  return Object.entries(groups).map(([g, v]) => `<h2>${esc(en() ? GROUP_EN[g] || g : g)}</h2>` + card(v.map((b) => `<div class="item">${line(esc(en() ? b.en : b.vi), esc((en() && b.vEn) || b.v))}</div>`).join(''))).join('');
+}
+function searchResults(q) {
+  if (!q.trim()) return benefitList('');
+  const s = SM.parse(q), C = pack.clinics;
+  const direct = pack.benefits.filter((b) => s.test([b.g, b.vi, b.en].join(' ')));
+  const related = pack.benefits.filter((b) => !direct.includes(b) && s.concepts.some((c) => c.pj?.test(b.vi)));
+  const steps = PROCESS.filter(([t, a]) => s.test(t + ' ' + a));
+  const find = (rows) => rows.filter((r) => s.clinic(r[0], [r[1], r[2], r[3]].join(' '))).sort((a, b) => (b[3] === clinic.city) - (a[3] === clinic.city));
+  const yes = find(C.network), no = find(C.excluded);
+  // Cơ sở ghi rõ không bảo lãnh điều trị mắt.
+  const noEye = s.concepts.some((c) => c.id === 'eye') ? C.network.filter((r) => /does not apply to eye/i.test(C.remarks[r[5]] || '')) : [];
+  const out = [s.concepts.length ? `<p class="small">${esc(SM.explain(s))}</p>` : ''];
+  if (noEye.length) out.push(card(`<p class="small red"><b>Không bảo lãnh điều trị mắt:</b> ${noEye.map((r) => esc(r[0])).join(', ')}</p>`));
+  if (direct.length) out.push('<h2>Quyền lợi khớp</h2>', benefitCards(direct));
+  if (related.length) out.push('<h2>Quyền lợi có thể liên quan</h2><p class="small orange">App suy ra từ loại khám. Danh sách quyền lợi không ghi riêng và chưa có điều khoản loại trừ, hãy hỏi FHVI trước.</p>', benefitCards(related));
+  if (steps.length) out.push('<h2>Quy trình</h2>', ...steps.map(([t, a]) => card(`<strong>${esc(t)}</strong><p class="small">${esc(a)}</p>`)));
+  if (yes.length) out.push(`<h2>Cơ sở bảo lãnh (${yes.length})</h2>`, yes.slice(0, 10).map((r) => clinicCard(r, false)).join(''), yes.length > 10 ? '<a class="btn" href="#/pj/pk">Xem tiếp ở Phòng khám</a>' : '');
+  if (no.length) out.push(`<h2 class="red">Cơ sở loại trừ (${no.length})</h2>`, no.slice(0, 5).map((r) => clinicCard(r, true)).join(''));
+  if (!direct.length && !related.length && !steps.length && !yes.length && !no.length) out.push(card('Không thấy trong dữ liệu PJICO. Thử từ ngắn hơn, hoặc dùng mục Hỏi Claude bên dưới.'));
+  return out.join('');
 }
 const PROCESS = [
   ['Bảo lãnh viện phí', 'Đưa thẻ và CCCD ở quầy bảo hiểm tư nhân trước khi khám. Ngoại trú chờ khoảng 30 phút, nội trú 24 giờ. Không bảo lãnh: điều trị tai nạn, ngoài giờ quầy, thiếu thẻ hoặc giấy tờ, chi phí trước nhập viện và tái khám sau ra viện, dưỡng nhi, chi phí theo yêu cầu, trợ cấp.'],
@@ -218,20 +241,23 @@ const PROCESS = [
   ['Điều app chưa biết', 'Điểm loại trừ, thời gian chờ, bảng tỷ lệ thương tật, hạn cuối nộp hồ sơ. Các tài liệu đã nhận không nêu.'],
 ];
 function searchPage() {
-  return `<h1>Tra quyền lợi PJICO</h1>${langBar()}<input data-pj="q" aria-label="Tìm quyền lợi" placeholder="Ví dụ: răng, sinh mổ, trợ cấp">
-    <div id="pj-benefits" style="display:flex;flex-direction:column;gap:10px">${benefitList('')}</div>
+  return `<h1>Tra quyền lợi PJICO</h1>${langBar()}<input data-pj="q" aria-label="Tìm mọi thứ về PJICO" placeholder="Ví dụ: khám mắt, sinh mổ, nộp hồ sơ">
+    <div id="pj-benefits" style="display:flex;flex-direction:column;gap:10px">${searchResults('')}</div>
     <h2>Quy trình và liên hệ</h2>${PROCESS.map(([t, a]) => `<details class="card"><summary>${t}</summary><p>${esc(a)}</p></details>`).join('')}
     <form class="card" data-submit="pj-ask"><strong>Hỏi Claude</strong>${area('Câu hỏi (không ghi tên, số thẻ)', 'q', '')}<button>Chép câu hỏi và mở Claude</button><pre id="answer"></pre></form>`;
 }
 
 function clinicResults() {
-  const C = pack.clinics, ok = hit(clinic.q);
-  const list = C[clinic.list].filter((r) => (!clinic.city || r[3] === clinic.city || (clinic.list === 'excluded' && !r[3])) && (!clinic.q || ok([r[0], r[1], r[2], r[3]].join(' '))));
+  const C = pack.clinics, sm = SM.parse(clinic.q), ok = sm.clinic;
+  const list = C[clinic.list].filter((r) => (!clinic.city || r[3] === clinic.city || (clinic.list === 'excluded' && !r[3])) && (!clinic.q || ok(r[0], [r[1], r[2], r[3]].join(' '))));
   const bad = clinic.list === 'excluded';
-  const other = clinic.q ? C[bad ? 'network' : 'excluded'].filter((r) => ok([r[0], r[1], r[2]].join(' '))).length : 0;
+  const other = clinic.q ? C[bad ? 'network' : 'excluded'].filter((r) => ok(r[0], [r[1], r[2]].join(' '))).length : 0;
   return `<p class="small">${list.length} cơ sở${list.length > 60 ? ', hiện 60 đầu tiên. Gõ tên hoặc quận để thu hẹp.' : ''}</p>
     ${other ? `<p class="small orange">Danh sách ${bad ? 'bảo lãnh' : 'LOẠI TRỪ'} có ${other} cơ sở khớp từ này, hãy xem cả hai.</p>` : ''}
-    ${list.slice(0, 60).map((r) => card(`<strong class="${bad ? 'red' : ''}">${esc(r[0])}</strong><span class="small">${esc([r[1], r[2], place(r[3]), place(r[4])].filter(Boolean).join(', '))}</span>${noPjico(r[5]) ? `<p class="small red"><b>${en() ? 'No direct billing for PJICO customers' : 'KHÔNG bảo lãnh cho khách PJICO'}</b></p>` : ''}${remark(r[5]) ? `<p class="small orange">${esc(remark(r[5]))}</p>` : ''}`)).join('')}`;
+    ${list.slice(0, 60).map((r) => clinicCard(r, bad)).join('')}`;
+}
+function clinicCard(r, bad) {
+  return card(`<strong class="${bad ? 'red' : ''}">${esc(r[0])}</strong><span class="small">${esc([r[1], r[2], place(r[3]), place(r[4])].filter(Boolean).join(', '))}</span>${noPjico(r[5]) ? `<p class="small red"><b>${en() ? 'No direct billing for PJICO customers' : 'KHÔNG bảo lãnh cho khách PJICO'}</b></p>` : ''}${remark(r[5]) ? `<p class="small orange">${esc(remark(r[5]))}</p>` : ''}`);
 }
 function clinicPage() {
   const cities = [...new Set(pack.clinics.network.map((r) => r[3]).filter(Boolean))].sort();
@@ -370,7 +396,7 @@ export const changes = {
   'pj-city': (el) => { clinic.city = el.value; $('#pj-clinics').innerHTML = clinicResults(); },
 };
 export function input(el) {
-  if (el.dataset.pj === 'q') $('#pj-benefits').innerHTML = benefitList(el.value);
+  if (el.dataset.pj === 'q') $('#pj-benefits').innerHTML = searchResults(el.value);
   if (el.dataset.pj === 'clinic') { clinic.q = el.value; $('#pj-clinics').innerHTML = clinicResults(); }
 }
 export function onFormChange(target) { if (target.closest('form[data-submit="pj-claim"]') && target.matches('select, input[type=checkbox], input[type=date]')) { sync(); redraw(); } }
