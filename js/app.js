@@ -5,8 +5,9 @@ import * as ocr from './ocr.js';
 import * as X from './export.js';
 import * as A from './extras.js';
 import * as C from './clinics.js';
+import * as PJ from './pjico.js';
 
-export const VERSION = '1.2.0';
+export const VERSION = '1.3.0';
 const { money, viDate, TYPES, CONDITIONS, CATS } = E;
 const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -20,7 +21,11 @@ const go = (hash) => { if (location.hash === hash) render(); else location.hash 
 async function reload() {
   S.pack = await db.getKV('pack', null);
   S.members = (await db.live('members')).sort((a, b) => (a.order || 0) - (b.order || 0));
-  S.claims = await db.live('claims');
+  const all = await db.live('claims');
+  S.claims = all.filter((c) => c.ins !== 'pjico'); // hạn mức Bảo Việt không tính hồ sơ PJICO
+  S.pj = all.filter((c) => c.ins === 'pjico');
+  S.ins = await db.getKV('ins', '');
+  await PJ.load();
   S.bhyt = await db.live('bhyt');
   S.who = await db.getKV('who', '');
 }
@@ -272,8 +277,13 @@ async function render() {
   else if (page === 'bhyt') html = bhytPage();
   else if (page === 'pk') html = C.page();
   else if (page === 'caidat') html = await settings();
-  else html = home();
+  else if (page === 'pj') html = PJ.render(id, sub);
+  else html = PJ.switcher('bv') + home();
   view.innerHTML = html;
+  if (page === 'pj' || (S.ins === 'pjico' && ['bhyt', 'caidat'].includes(page))) {
+    $('#nav').innerHTML = S.locked ? '' : PJ.nav.map(([h, t]) => (h === 'chup' ? `<a href="#/pj/moi" data-act="pj-new">${t}</a>` : `<a href="${h}" class="${location.hash === h ? 'on' : ''}">${t}</a>`)).join('');
+    return;
+  }
   const nav = [['', 'Trang chủ'], ['tracuu', 'Tra cứu'], ['chup', 'Chụp'], ['hoso', 'Hồ sơ'], ['bhyt', 'BHYT']];
   $('#nav').innerHTML = S.locked ? '' : nav.map(([p, t]) => (p === 'chup' ? `<a href="#/chung-tu" data-act="new">${t}</a>` : `<a href="#/${p}" class="${page === p || (page === 'dn' && p === 'tracuu') ? 'on' : ''}">${t}</a>`)).join('');
 }
@@ -286,6 +296,7 @@ async function autoClinics() {
   try { if (await C.update()) { if (location.hash === '#/pk') await render(); toast('Đã cập nhật danh sách phòng khám'); } } catch (e) { checked = false; toast(e.message); }
 }
 document.addEventListener('input', (e) => {
+  if (e.target.dataset.pj) return PJ.input(e.target);
   if (e.target.hasAttribute('data-defq')) { $('#def-list').innerHTML = defResults(e.target.value); return; }
   const k = e.target.dataset.clinic;
   if (!k) return;
@@ -468,6 +479,7 @@ async function readClinics(file) {
 const changes = {
   async pack(el) {
     const p = JSON.parse(await el.files[0].text());
+    if (p.kind === 'pjico-pack') { await PJ.importPack(p); await db.setKV('ins', 'pjico'); await reload(); go('#/pj'); return toast('Đã nạp ' + p.name); }
     if (p.kind !== 'benefit-pack' || !p.limits) throw new Error('Đây không phải file gói quyền lợi');
     await db.setKV('pack', p); await reload(); render(); toast('Đã nạp ' + p.name);
   },
@@ -482,6 +494,9 @@ const changes = {
   },
 };
 
+Object.assign(acts, PJ.acts); Object.assign(submits, PJ.submits); Object.assign(changes, PJ.changes);
+PJ.init({ S, toast, go, render, reload, esc, field, opt, check, formData, addFiles, filesOf, today, bar });
+
 const fail = (e) => { console.error(e); toast('Lỗi: ' + (e.message || e), 6000); };
 document.addEventListener('click', (e) => {
   const el = e.target.closest('[data-act]');
@@ -493,6 +508,7 @@ document.addEventListener('submit', (e) => { e.preventDefault(); Promise.resolve
 document.addEventListener('change', (e) => {
   const key = e.target.dataset.change;
   if (key) return void Promise.resolve().then(() => changes[key](e.target)).catch(fail);
+  PJ.onFormChange(e.target);
   if (e.target.closest('form[data-submit="claim"]') && e.target.matches('select, input[type=checkbox], input[type=date]')) { const y = scrollY; syncDraft(); render().then(() => scrollTo(0, y)); }
 });
 // Khóa lại khi rời app quá 2 phút.
@@ -506,7 +522,7 @@ document.addEventListener('visibilitychange', async () => {
 async function warmCache() {
   await navigator.serviceWorker.ready;
   const cache = await caches.open('sbh-vendor');
-  const files = ['tess/tesseract.min.js', 'tess/worker.min.js', 'tess/tesseract-core-simd-lstm.js', 'tess/tesseract-core-simd-lstm.wasm', 'tess/vie.traineddata.gz', 'exceljs.min.js', 'pdf-lib.min.js', 'fontkit.umd.min.js', 'pdf.min.mjs', 'pdf.worker.min.mjs', 'DejaVuSans.ttf', 'DejaVuSans-Bold.ttf'];
+  const files = ['tess/tesseract.min.js', 'tess/worker.min.js', 'tess/tesseract-core-simd-lstm.js', 'tess/tesseract-core-simd-lstm.wasm', 'tess/vie.traineddata.gz', 'exceljs.min.js', 'pdf-lib.min.js', 'fontkit.umd.min.js', 'pdf.min.mjs', 'pdf.worker.min.mjs', 'jszip.min.js', 'DejaVuSans.ttf', 'DejaVuSans-Bold.ttf'];
   for (const f of files) { const url = new URL('vendor/' + f, location.href).href; if (!(await cache.match(url))) await cache.add(url).catch(() => {}); }
 }
 
@@ -516,6 +532,7 @@ async function warmCache() {
   S.clinics = await db.getKV('clinics', []);
   await C.load();
   S.locked = !!(await db.getKV('lock'))?.hash;
+  if (S.ins === 'pjico' && ['', '#', '#/'].includes(location.hash)) history.replaceState(null, '', '#/pj');
   await render();
   autoClinics();
   navigator.storage?.persist?.();

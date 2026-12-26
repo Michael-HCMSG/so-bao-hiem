@@ -26,7 +26,7 @@ export async function excel(name, sheets) {
   await save(new Blob([await wb.xlsx.writeBuffer()], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }), name);
 }
 
-async function newPdf() {
+async function newPdf({ blank = false } = {}) {
   await loadScript(base + 'pdf-lib.min.js'); await loadScript(base + 'fontkit.umd.min.js');
   const { PDFDocument, rgb } = window.PDFLib;
   const doc = await PDFDocument.create(); doc.registerFontkit(window.fontkit);
@@ -34,7 +34,7 @@ async function newPdf() {
   const bold = await doc.embedFont(await (await fetch(base + 'DejaVuSans-Bold.ttf')).arrayBuffer(), { subset: false });
   const A4 = [595, 842]; let page, y;
   const next = () => { page = doc.addPage(A4); y = 800; };
-  next();
+  if (!blank) next();
   const text = (s, { size = 10, b = false, indent = 0 } = {}) => {
     const f = b ? bold : font, max = 515 - indent;
     for (const para of String(s).split('\n')) {
@@ -63,7 +63,15 @@ async function newPdf() {
     return true;
   };
   const done = async (name) => save(new Blob([await doc.save()], { type: 'application/pdf' }), name);
-  return { text, attach, done, gap: () => { y -= 8; } };
+  return { text, attach, done, gap: () => { y -= 8; }, bytes: () => doc.save() };
+}
+
+export async function bundle(files) {
+  const pdf = await newPdf({ blank: true });
+  const skipped = [];
+  for (const f of files) if (!(await pdf.attach(f))) skipped.push(f.name);
+  if (skipped.length) throw new Error('Không ghép được tệp: ' + skipped.join(', '));
+  return pdf.bytes();
 }
 
 export async function claimDossier(claim, member, result, checklist, files) {
